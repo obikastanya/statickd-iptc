@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, the models, or the test-set manifest, please cite the paper."
+title: "StaticKD: Distilling a Multilingual IPTC News Topic Classifier into a Static Token-Logit Table for Lightweight CPU Inference"
+authors:
+  - family-names: Kastanya
+    given-names: Obi
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Alwy
+    given-names: Ananta Dwi Prayoga
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Sunaryono
+    given-names: Dwi
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Amaliah
+    given-names: Bilqis
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/obikastanya/statickd-iptc"
+keywords:
+  - knowledge distillation
+  - static embeddings
+  - multilingual text classification
+  - news topic classification
+  - IPTC Media Topics
+  - efficient inference
+preferred-citation:
+  type: article
+  title: "StaticKD: Distilling a Multilingual IPTC News Topic Classifier into a Static Token-Logit Table for Lightweight CPU Inference"
+  authors:
+    - family-names: Kastanya
+      given-names: Obi
+    - family-names: Alwy
+      given-names: Ananta Dwi Prayoga
+    - family-names: Sunaryono
+      given-names: Dwi
+    - family-names: Amaliah
+      given-names: Bilqis
+  # journal, year, volume, and doi: added on publication

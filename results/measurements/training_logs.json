@@ -1,0 +1,8368 @@
+{
+ "addition_bigram_hashing_seed0": {
+  "config": {
+   "name": "bigram_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 21,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.616219425512917,
+    "val_agreement": 0.821424408439212,
+    "seconds": 61.237117399985436
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2724369287793406,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 123.01369209995028
+   },
+   {
+    "epoch": 3,
+    "loss": 0.18263923092287535,
+    "val_agreement": 0.8357617437929828,
+    "seconds": 181.0050163999549
+   },
+   {
+    "epoch": 4,
+    "loss": 0.13709939623713135,
+    "val_agreement": 0.8359948711971092,
+    "seconds": 238.61101369996322
+   },
+   {
+    "epoch": 5,
+    "loss": 0.11069244935414073,
+    "val_agreement": 0.8329642149434666,
+    "seconds": 310.63169489998836
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09466457081744624,
+    "val_agreement": 0.835878307495046,
+    "seconds": 377.82937989995116
+   }
+  ],
+  "best_val_agreement": 0.8359948711971092,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 377.83693789999234,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_bigram_hashing_seed1": {
+  "config": {
+   "name": "bigram_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 21,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6171360713720707,
+    "val_agreement": 0.8252710106072969,
+    "seconds": 67.82534649997251
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2726202953055013,
+    "val_agreement": 0.829933558689824,
+    "seconds": 123.55216600000858
+   },
+   {
+    "epoch": 3,
+    "loss": 0.18335334513118096,
+    "val_agreement": 0.8314488868166453,
+    "seconds": 181.68042370001785
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1369791946528169,
+    "val_agreement": 0.8314488868166453,
+    "seconds": 239.75029549997998
+   },
+   {
+    "epoch": 5,
+    "loss": 0.11095875460460239,
+    "val_agreement": 0.8337801608579088,
+    "seconds": 313.2620059999754
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09529502385041931,
+    "val_agreement": 0.8305163772001398,
+    "seconds": 376.40445149998413
+   }
+  ],
+  "best_val_agreement": 0.8337801608579088,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 376.4131827999954,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_bigram_hashing_seed2": {
+  "config": {
+   "name": "bigram_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 21,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6155773790464678,
+    "val_agreement": 0.8255041380114232,
+    "seconds": 51.3449047000031
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2725479578264969,
+    "val_agreement": 0.8330807786455298,
+    "seconds": 111.61431870004162
+   },
+   {
+    "epoch": 3,
+    "loss": 0.1836363730361633,
+    "val_agreement": 0.8342464156661615,
+    "seconds": 172.21107740001753
+   },
+   {
+    "epoch": 4,
+    "loss": 0.13686844876210535,
+    "val_agreement": 0.8324979601352139,
+    "seconds": 232.03600260004168
+   },
+   {
+    "epoch": 5,
+    "loss": 0.11148969052736804,
+    "val_agreement": 0.8322648327310875,
+    "seconds": 393.3455241000047
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09507690294614353,
+    "val_agreement": 0.8327310875393402,
+    "seconds": 506.68974950001575
+   }
+  ],
+  "best_val_agreement": 0.8342464156661615,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 506.6938732000417,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_confidence_weighting_seed0": {
+  "config": {
+   "name": "conf_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 1.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6079947233860208,
+    "val_agreement": 0.8213078447371489,
+    "seconds": 41.859050400031265
+   },
+   {
+    "epoch": 2,
+    "loss": 0.29093877113169386,
+    "val_agreement": 0.8295838675836344,
+    "seconds": 83.86393390002195
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2045005482458606,
+    "val_agreement": 0.8333139060496562,
+    "seconds": 126.00509170000441
+   },
+   {
+    "epoch": 4,
+    "loss": 0.15641731649798818,
+    "val_agreement": 0.8350623615806038,
+    "seconds": 159.86778430000413
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1277097080480505,
+    "val_agreement": 0.8305163772001398,
+    "seconds": 185.25448870001128
+   },
+   {
+    "epoch": 6,
+    "loss": 0.10904352021127266,
+    "val_agreement": 0.8281851031588763,
+    "seconds": 210.22688210004708
+   }
+  ],
+  "best_val_agreement": 0.8350623615806038,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 210.22692350001307,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_confidence_weighting_seed1": {
+  "config": {
+   "name": "conf_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 1.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6095358968661246,
+    "val_agreement": 0.821424408439212,
+    "seconds": 23.095858399989083
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2911604918843805,
+    "val_agreement": 0.8276022846485604,
+    "seconds": 47.14129040000262
+   },
+   {
+    "epoch": 3,
+    "loss": 0.20527901607047702,
+    "val_agreement": 0.8280685394568131,
+    "seconds": 81.69048200000543
+   },
+   {
+    "epoch": 4,
+    "loss": 0.15684336561487877,
+    "val_agreement": 0.8295838675836344,
+    "seconds": 123.03954460000386
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1277236627964075,
+    "val_agreement": 0.8314488868166453,
+    "seconds": 164.49718419997953
+   },
+   {
+    "epoch": 6,
+    "loss": 0.1090874736101453,
+    "val_agreement": 0.8312157594125189,
+    "seconds": 205.870846899983
+   }
+  ],
+  "best_val_agreement": 0.8314488868166453,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 205.87095059995772,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_confidence_weighting_seed2": {
+  "config": {
+   "name": "conf_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 1.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6071215278413585,
+    "val_agreement": 0.8225900454598438,
+    "seconds": 41.566734299995005
+   },
+   {
+    "epoch": 2,
+    "loss": 0.290912331140806,
+    "val_agreement": 0.8326145238372771,
+    "seconds": 83.17770619998919
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2040612047506358,
+    "val_agreement": 0.8343629793682248,
+    "seconds": 124.52264669997385
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1571584668691237,
+    "val_agreement": 0.8328476512414035,
+    "seconds": 152.67923889996018
+   },
+   {
+    "epoch": 5,
+    "loss": 0.12807277623816712,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 176.21601019997615
+   },
+   {
+    "epoch": 6,
+    "loss": 0.10942906944702642,
+    "val_agreement": 0.8287679216691922,
+    "seconds": 200.18414719996508
+   }
+  ],
+  "best_val_agreement": 0.8343629793682248,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 200.18418859998928,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_130k_documents_seed0": {
+  "config": {
+   "name": "data130k_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8446521747821348,
+    "val_agreement": 0.7984595635430038,
+    "seconds": 104.4606973999762
+   },
+   {
+    "epoch": 2,
+    "loss": 0.38243651628706377,
+    "val_agreement": 0.8195121951219512,
+    "seconds": 212.1007382000098
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2496157459380606,
+    "val_agreement": 0.8256739409499358,
+    "seconds": 281.19345469999826
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17488773818254227,
+    "val_agreement": 0.8249037227214377,
+    "seconds": 317.6800256999559
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13460889721907635,
+    "val_agreement": 0.8215661103979461,
+    "seconds": 430.759439299989
+   },
+   {
+    "epoch": 6,
+    "loss": 0.10956449355943347,
+    "val_agreement": 0.8231065468549422,
+    "seconds": 547.2339462999953
+   }
+  ],
+  "best_val_agreement": 0.8256739409499358,
+  "train_docs": 125947,
+  "val_docs": 3895,
+  "device": "cuda",
+  "train_seconds": 547.2342407999677,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_130k_documents_seed1": {
+  "config": {
+   "name": "data130k_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8467910170676324,
+    "val_agreement": 0.8025673940949936,
+    "seconds": 22.12558499997249
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3817438183093835,
+    "val_agreement": 0.8166880616174583,
+    "seconds": 51.55434139998397
+   },
+   {
+    "epoch": 3,
+    "loss": 0.24947995903471368,
+    "val_agreement": 0.8182284980744544,
+    "seconds": 99.45211489999201
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17508772743584605,
+    "val_agreement": 0.8220795892169448,
+    "seconds": 142.85811669996474
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13403693804006983,
+    "val_agreement": 0.8195121951219512,
+    "seconds": 170.02167549997102
+   },
+   {
+    "epoch": 6,
+    "loss": 0.10958330700080227,
+    "val_agreement": 0.8225930680359436,
+    "seconds": 200.7140267000068
+   }
+  ],
+  "best_val_agreement": 0.8225930680359436,
+  "train_docs": 125947,
+  "val_docs": 3895,
+  "device": "cuda",
+  "train_seconds": 201.3666904999991,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_130k_documents_seed2": {
+  "config": {
+   "name": "data130k_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.841800061560671,
+    "val_agreement": 0.7845956354300385,
+    "seconds": 29.187752300000284
+   },
+   {
+    "epoch": 2,
+    "loss": 0.38120799746892753,
+    "val_agreement": 0.7997432605905006,
+    "seconds": 61.363720900029875
+   },
+   {
+    "epoch": 3,
+    "loss": 0.249453102055242,
+    "val_agreement": 0.8082156611039795,
+    "seconds": 94.33847220003372
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17638484823806794,
+    "val_agreement": 0.8148908857509628,
+    "seconds": 129.73413679999067
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1336576362108754,
+    "val_agreement": 0.8089858793324776,
+    "seconds": 164.99770060001174
+   },
+   {
+    "epoch": 6,
+    "loss": 0.1094405200838073,
+    "val_agreement": 0.8107830551989731,
+    "seconds": 198.68435500003397
+   }
+  ],
+  "best_val_agreement": 0.8148908857509628,
+  "train_docs": 125947,
+  "val_docs": 3895,
+  "device": "cuda",
+  "train_seconds": 198.68448619998526,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_130k_documents_seed3": {
+  "config": {
+   "name": "data130k_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8429454761104167,
+    "val_agreement": 0.7976893453145057,
+    "seconds": 36.73799550003605
+   },
+   {
+    "epoch": 2,
+    "loss": 0.38068181118749395,
+    "val_agreement": 0.8118100128369705,
+    "seconds": 111.40720970003167
+   },
+   {
+    "epoch": 3,
+    "loss": 0.24871147819427772,
+    "val_agreement": 0.8151476251604621,
+    "seconds": 148.85672749998048
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17477116123576666,
+    "val_agreement": 0.8200256739409499,
+    "seconds": 177.17884980002418
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1336541943191482,
+    "val_agreement": 0.8177150192554558,
+    "seconds": 292.58114730002126
+   },
+   {
+    "epoch": 6,
+    "loss": 0.1093822588294699,
+    "val_agreement": 0.8202824133504493,
+    "seconds": 389.07326829998055
+   }
+  ],
+  "best_val_agreement": 0.8202824133504493,
+  "train_docs": 125947,
+  "val_docs": 3895,
+  "device": "cuda",
+  "train_seconds": 389.55936070001917,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_130k_documents_seed4": {
+  "config": {
+   "name": "data130k_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8461092831855749,
+    "val_agreement": 0.7930680359435174,
+    "seconds": 30.626248200016562
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3813850689219168,
+    "val_agreement": 0.8020539152759949,
+    "seconds": 87.71589930000482
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2495430196087616,
+    "val_agreement": 0.8082156611039795,
+    "seconds": 116.4023691000184
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17570612949651088,
+    "val_agreement": 0.8051347881899872,
+    "seconds": 144.90839549998054
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13305647795651548,
+    "val_agreement": 0.8059050064184853,
+    "seconds": 171.65146449999884
+   },
+   {
+    "epoch": 6,
+    "loss": 0.10998521221164344,
+    "val_agreement": 0.8082156611039795,
+    "seconds": 199.3711266000173
+   }
+  ],
+  "best_val_agreement": 0.8082156611039795,
+  "train_docs": 125947,
+  "val_docs": 3895,
+  "device": "cuda",
+  "train_seconds": 199.37125709996326,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_emmediatopic_only_seed0": {
+  "config": {
+   "name": "emm_only_s0",
+   "sources": [
+    "emmediatopic"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.7299607665625343,
+    "val_agreement": 0.6533333333333333,
+    "seconds": 2.633637799997814
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9703387324959531,
+    "val_agreement": 0.7233333333333334,
+    "seconds": 5.734696900006384
+   },
+   {
+    "epoch": 3,
+    "loss": 0.6800962625557047,
+    "val_agreement": 0.7483333333333333,
+    "seconds": 9.04212539998116
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5135186632277549,
+    "val_agreement": 0.7683333333333333,
+    "seconds": 12.526366600010078
+   },
+   {
+    "epoch": 5,
+    "loss": 0.39923979460012793,
+    "val_agreement": 0.7733333333333333,
+    "seconds": 15.729857700003777
+   },
+   {
+    "epoch": 6,
+    "loss": 0.31179062574610067,
+    "val_agreement": 0.7716666666666666,
+    "seconds": 18.972529000020586
+   },
+   {
+    "epoch": 7,
+    "loss": 0.24516586182337782,
+    "val_agreement": 0.775,
+    "seconds": 22.207145799999125
+   },
+   {
+    "epoch": 8,
+    "loss": 0.1918571938579232,
+    "val_agreement": 0.77,
+    "seconds": 26.66230640001595
+   },
+   {
+    "epoch": 9,
+    "loss": 0.15484118073096764,
+    "val_agreement": 0.78,
+    "seconds": 30.54276659997413
+   },
+   {
+    "epoch": 10,
+    "loss": 0.1259404598265001,
+    "val_agreement": 0.7766666666666666,
+    "seconds": 34.60005419998197
+   }
+  ],
+  "best_val_agreement": 0.78,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 34.60011970001506,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_emmediatopic_only_seed1": {
+  "config": {
+   "name": "emm_only_s1",
+   "sources": [
+    "emmediatopic"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.735917600861477,
+    "val_agreement": 0.6433333333333333,
+    "seconds": 4.311433599970769
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9730282087530634,
+    "val_agreement": 0.715,
+    "seconds": 8.804289299994707
+   },
+   {
+    "epoch": 3,
+    "loss": 0.6828370627396965,
+    "val_agreement": 0.745,
+    "seconds": 13.532447399978992
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5153493483861288,
+    "val_agreement": 0.7566666666666667,
+    "seconds": 17.88306650001323
+   },
+   {
+    "epoch": 5,
+    "loss": 0.40187468106793883,
+    "val_agreement": 0.77,
+    "seconds": 22.962796800013166
+   },
+   {
+    "epoch": 6,
+    "loss": 0.312624456662156,
+    "val_agreement": 0.775,
+    "seconds": 42.80838349997066
+   },
+   {
+    "epoch": 7,
+    "loss": 0.2445487490679958,
+    "val_agreement": 0.7783333333333333,
+    "seconds": 49.005046500009485
+   },
+   {
+    "epoch": 8,
+    "loss": 0.19545685485152914,
+    "val_agreement": 0.7766666666666666,
+    "seconds": 56.38582409999799
+   },
+   {
+    "epoch": 9,
+    "loss": 0.15417514657816872,
+    "val_agreement": 0.7866666666666666,
+    "seconds": 67.21072550001554
+   },
+   {
+    "epoch": 10,
+    "loss": 0.1254154306286239,
+    "val_agreement": 0.7916666666666666,
+    "seconds": 73.5226721999934
+   }
+  ],
+  "best_val_agreement": 0.7916666666666666,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 74.51189979998162,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_emmediatopic_only_seed2": {
+  "config": {
+   "name": "emm_only_s2",
+   "sources": [
+    "emmediatopic"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.7265251933938206,
+    "val_agreement": 0.6383333333333333,
+    "seconds": 4.133036199957132
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9717049565252298,
+    "val_agreement": 0.7283333333333334,
+    "seconds": 8.878993899968918
+   },
+   {
+    "epoch": 3,
+    "loss": 0.6822742799130996,
+    "val_agreement": 0.7533333333333333,
+    "seconds": 13.773223900003359
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5145745930498583,
+    "val_agreement": 0.765,
+    "seconds": 19.044228699989617
+   },
+   {
+    "epoch": 5,
+    "loss": 0.3973544764243337,
+    "val_agreement": 0.77,
+    "seconds": 23.568864099972416
+   },
+   {
+    "epoch": 6,
+    "loss": 0.31207790842937555,
+    "val_agreement": 0.7733333333333333,
+    "seconds": 27.645600699994247
+   },
+   {
+    "epoch": 7,
+    "loss": 0.24465010118464825,
+    "val_agreement": 0.77,
+    "seconds": 31.73380679998081
+   },
+   {
+    "epoch": 8,
+    "loss": 0.1953551928841635,
+    "val_agreement": 0.7833333333333333,
+    "seconds": 35.33285619999515
+   },
+   {
+    "epoch": 9,
+    "loss": 0.15515286849178497,
+    "val_agreement": 0.7816666666666666,
+    "seconds": 39.354955499991775
+   },
+   {
+    "epoch": 10,
+    "loss": 0.12577796412674902,
+    "val_agreement": 0.7866666666666666,
+    "seconds": 43.02379949996248
+   }
+  ],
+  "best_val_agreement": 0.7866666666666666,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 43.44986860000063,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_emmediatopic_only_seed3": {
+  "config": {
+   "name": "emm_only_s3",
+   "sources": [
+    "emmediatopic"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.734079641870933,
+    "val_agreement": 0.6533333333333333,
+    "seconds": 3.3125962000340223
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9727939038780262,
+    "val_agreement": 0.7566666666666667,
+    "seconds": 7.297572500014212
+   },
+   {
+    "epoch": 3,
+    "loss": 0.6833020153612194,
+    "val_agreement": 0.7666666666666667,
+    "seconds": 11.494542000000365
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5159421031034426,
+    "val_agreement": 0.7716666666666666,
+    "seconds": 16.22416450001765
+   },
+   {
+    "epoch": 5,
+    "loss": 0.40149795025488727,
+    "val_agreement": 0.785,
+    "seconds": 44.16635990003124
+   },
+   {
+    "epoch": 6,
+    "loss": 0.31153629607099903,
+    "val_agreement": 0.7866666666666666,
+    "seconds": 62.822272400022484
+   },
+   {
+    "epoch": 7,
+    "loss": 0.24438026419567196,
+    "val_agreement": 0.7983333333333333,
+    "seconds": 77.00379009998869
+   },
+   {
+    "epoch": 8,
+    "loss": 0.1932648629343549,
+    "val_agreement": 0.8016666666666666,
+    "seconds": 93.13781510002445
+   },
+   {
+    "epoch": 9,
+    "loss": 0.15599376695974432,
+    "val_agreement": 0.8083333333333333,
+    "seconds": 97.61169609997887
+   },
+   {
+    "epoch": 10,
+    "loss": 0.12440990533667429,
+    "val_agreement": 0.81,
+    "seconds": 101.99704480002401
+   }
+  ],
+  "best_val_agreement": 0.81,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 102.57908390002558,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_emmediatopic_only_seed4": {
+  "config": {
+   "name": "emm_only_s4",
+   "sources": [
+    "emmediatopic"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.736100428175218,
+    "val_agreement": 0.685,
+    "seconds": 3.768665899988264
+   },
+   {
+    "epoch": 2,
+    "loss": 0.976504905782517,
+    "val_agreement": 0.76,
+    "seconds": 7.80314560001716
+   },
+   {
+    "epoch": 3,
+    "loss": 0.683764797331083,
+    "val_agreement": 0.77,
+    "seconds": 11.659526699979324
+   },
+   {
+    "epoch": 4,
+    "loss": 0.517510840896726,
+    "val_agreement": 0.7833333333333333,
+    "seconds": 15.663173999986611
+   },
+   {
+    "epoch": 5,
+    "loss": 0.399768204283793,
+    "val_agreement": 0.79,
+    "seconds": 19.358722399978433
+   },
+   {
+    "epoch": 6,
+    "loss": 0.31136856786291983,
+    "val_agreement": 0.7833333333333333,
+    "seconds": 23.279550099978223
+   },
+   {
+    "epoch": 7,
+    "loss": 0.24503555785704761,
+    "val_agreement": 0.8,
+    "seconds": 26.844868700020015
+   },
+   {
+    "epoch": 8,
+    "loss": 0.19519705209795005,
+    "val_agreement": 0.7916666666666666,
+    "seconds": 31.221160700020846
+   },
+   {
+    "epoch": 9,
+    "loss": 0.15661265327297028,
+    "val_agreement": 0.7966666666666666,
+    "seconds": 35.37196690001292
+   },
+   {
+    "epoch": 10,
+    "loss": 0.1255911153559834,
+    "val_agreement": 0.795,
+    "seconds": 39.48977460002061
+   }
+  ],
+  "best_val_agreement": 0.8,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 39.48986849997891,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_frozen_embeddings_seed0": {
+  "config": {
+   "name": "frozen_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": true,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.708004901815682,
+    "val_agreement": 0.793798811050239,
+    "seconds": 57.23925280000549
+   },
+   {
+    "epoch": 2,
+    "loss": 0.5314319133242815,
+    "val_agreement": 0.799743559855461,
+    "seconds": 91.14458099997137
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5220431856704463,
+    "val_agreement": 0.8025410887049773,
+    "seconds": 124.39941199996974
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5199489545302287,
+    "val_agreement": 0.8021913975987878,
+    "seconds": 165.03240580001147
+   },
+   {
+    "epoch": 5,
+    "loss": 0.518441374408082,
+    "val_agreement": 0.8023079613008509,
+    "seconds": 207.92354450002313
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5180824360349071,
+    "val_agreement": 0.8044061079379881,
+    "seconds": 245.15904729999602
+   }
+  ],
+  "best_val_agreement": 0.8044061079379881,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 245.80199990002438,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_frozen_embeddings_seed1": {
+  "config": {
+   "name": "frozen_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": true,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7099188496274886,
+    "val_agreement": 0.7934491199440494,
+    "seconds": 42.44020160002401
+   },
+   {
+    "epoch": 2,
+    "loss": 0.5304546378377566,
+    "val_agreement": 0.7993938687492714,
+    "seconds": 139.8634713999927
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5234879894387519,
+    "val_agreement": 0.8024245250029141,
+    "seconds": 234.41192020004382
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5198283077049597,
+    "val_agreement": 0.801025760578156,
+    "seconds": 268.17608020000625
+   },
+   {
+    "epoch": 5,
+    "loss": 0.51976313877268,
+    "val_agreement": 0.801725142790535,
+    "seconds": 301.4135632000398
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5178740808888961,
+    "val_agreement": 0.8005595057699032,
+    "seconds": 332.11907890002476
+   }
+  ],
+  "best_val_agreement": 0.8024245250029141,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 332.11927690001903,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_frozen_embeddings_seed2": {
+  "config": {
+   "name": "frozen_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": true,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7073938794258723,
+    "val_agreement": 0.793215992539923,
+    "seconds": 38.941930799977854
+   },
+   {
+    "epoch": 2,
+    "loss": 0.5306656976373557,
+    "val_agreement": 0.7991607413451451,
+    "seconds": 77.80440669995733
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5210177154792967,
+    "val_agreement": 0.799743559855461,
+    "seconds": 124.4464857999701
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5189021751903475,
+    "val_agreement": 0.7996269961533978,
+    "seconds": 169.1715639999602
+   },
+   {
+    "epoch": 5,
+    "loss": 0.5190961245682914,
+    "val_agreement": 0.8018417064925982,
+    "seconds": 217.28150909999385
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5180796475236076,
+    "val_agreement": 0.8016085790884718,
+    "seconds": 322.82765269995434
+   }
+  ],
+  "best_val_agreement": 0.8018417064925982,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 322.8277554999804,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_frozen_embeddings_seed3": {
+  "config": {
+   "name": "frozen_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": true,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7075561032861293,
+    "val_agreement": 0.7960135213894394,
+    "seconds": 31.920593700022437
+   },
+   {
+    "epoch": 2,
+    "loss": 0.530989290218943,
+    "val_agreement": 0.8006760694719665,
+    "seconds": 67.21855460002553
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5216674844054896,
+    "val_agreement": 0.8005595057699032,
+    "seconds": 110.00308950000908
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5201650769804335,
+    "val_agreement": 0.8037067257256091,
+    "seconds": 149.86058780003805
+   },
+   {
+    "epoch": 5,
+    "loss": 0.5191635250955834,
+    "val_agreement": 0.8037067257256091,
+    "seconds": 274.89861360000214
+   },
+   {
+    "epoch": 6,
+    "loss": 0.519404551243804,
+    "val_agreement": 0.8021913975987878,
+    "seconds": 451.7651326000341
+   }
+  ],
+  "best_val_agreement": 0.8037067257256091,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 451.78153710003244,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_frozen_embeddings_seed4": {
+  "config": {
+   "name": "frozen_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": true,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7096225607419927,
+    "val_agreement": 0.7982282317286397,
+    "seconds": 51.52918700000737
+   },
+   {
+    "epoch": 2,
+    "loss": 0.5319059606474779,
+    "val_agreement": 0.8075533278936939,
+    "seconds": 102.94921880000038
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5230920543601065,
+    "val_agreement": 0.8111668026576524,
+    "seconds": 155.8862289999961
+   },
+   {
+    "epoch": 4,
+    "loss": 0.5195517160194394,
+    "val_agreement": 0.8091852197225784,
+    "seconds": 207.068843999994
+   },
+   {
+    "epoch": 5,
+    "loss": 0.5197397991705447,
+    "val_agreement": 0.8115164937638419,
+    "seconds": 251.870801400044
+   },
+   {
+    "epoch": 6,
+    "loss": 0.517781805719821,
+    "val_agreement": 0.8126821307844737,
+    "seconds": 292.93557810003404
+   }
+  ],
+  "best_val_agreement": 0.8126821307844737,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 293.54630750004435,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed0": {
+  "config": {
+   "name": "full_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6233039829187201,
+    "val_agreement": 0.8221237906515911,
+    "seconds": 39.86085449997336
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3106548794191528,
+    "val_agreement": 0.8294673038815713,
+    "seconds": 80.39317089994438
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22195427007474655,
+    "val_agreement": 0.8317985779228348,
+    "seconds": 121.85042239999166
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17161749234147125,
+    "val_agreement": 0.8344795430702879,
+    "seconds": 162.97944309999002
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1414542264779097,
+    "val_agreement": 0.8322648327310875,
+    "seconds": 202.94646569999168
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12131868820701071,
+    "val_agreement": 0.8286513579671291,
+    "seconds": 242.65882319997763
+   }
+  ],
+  "best_val_agreement": 0.8344795430702879,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 242.65886659995886,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed1": {
+  "config": {
+   "name": "full_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6248055211769913,
+    "val_agreement": 0.8220072269495279,
+    "seconds": 39.854123700002674
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3107810388179517,
+    "val_agreement": 0.8290010490733186,
+    "seconds": 80.40515010000672
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22294323488100365,
+    "val_agreement": 0.82795197575475,
+    "seconds": 121.93534640001599
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17204186330533516,
+    "val_agreement": 0.8295838675836344,
+    "seconds": 162.85913400002755
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14136258607801613,
+    "val_agreement": 0.8320317053269611,
+    "seconds": 202.7027964000008
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12148610144736693,
+    "val_agreement": 0.829933558689824,
+    "seconds": 242.78111750003882
+   }
+  ],
+  "best_val_agreement": 0.8320317053269611,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 242.78117020003265,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed2": {
+  "config": {
+   "name": "full_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6227235761026275,
+    "val_agreement": 0.8239888098846019,
+    "seconds": 40.529575900000054
+   },
+   {
+    "epoch": 2,
+    "loss": 0.31065428306326703,
+    "val_agreement": 0.831915141624898,
+    "seconds": 81.75343669997528
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22169557573075221,
+    "val_agreement": 0.8354120526867933,
+    "seconds": 122.81215399998473
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17242159721423087,
+    "val_agreement": 0.8320317053269611,
+    "seconds": 174.2149211000069
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1417450295038346,
+    "val_agreement": 0.8308660683063294,
+    "seconds": 231.15701699996134
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12200921467394943,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 287.4923908999772
+   }
+  ],
+  "best_val_agreement": 0.8354120526867933,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 287.4926194999716,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed3": {
+  "config": {
+   "name": "full_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6223256639486422,
+    "val_agreement": 0.8230563002680965,
+    "seconds": 40.524100200040266
+   },
+   {
+    "epoch": 2,
+    "loss": 0.31074053817009617,
+    "val_agreement": 0.8295838675836344,
+    "seconds": 81.71601480001118
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22198659952611322,
+    "val_agreement": 0.8343629793682248,
+    "seconds": 122.82673820003401
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17238171256298176,
+    "val_agreement": 0.837160508217741,
+    "seconds": 174.57392440002877
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14168000534042738,
+    "val_agreement": 0.8347126704744142,
+    "seconds": 232.3873287999886
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12172693263242527,
+    "val_agreement": 0.8333139060496562,
+    "seconds": 288.55594660004135
+   }
+  ],
+  "best_val_agreement": 0.837160508217741,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 288.55608710000524,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed4": {
+  "config": {
+   "name": "full_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6241691755461813,
+    "val_agreement": 0.826669775032055,
+    "seconds": 53.01431689999299
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3106089252574575,
+    "val_agreement": 0.8375101993239306,
+    "seconds": 108.7469878999982
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22167707030735756,
+    "val_agreement": 0.8365776897074251,
+    "seconds": 164.75572350004222
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17106565925321465,
+    "val_agreement": 0.8383261452383728,
+    "seconds": 220.3194868999999
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14150954226575996,
+    "val_agreement": 0.8359948711971092,
+    "seconds": 279.8178256000392
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12154277841022035,
+    "val_agreement": 0.8369273808136146,
+    "seconds": 341.1660832000198
+   }
+  ],
+  "best_val_agreement": 0.8383261452383728,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 341.1661485999939,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed5": {
+  "config": {
+   "name": "full_s5",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 5,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6222161889543828,
+    "val_agreement": 0.8155962233360532,
+    "seconds": 53.82574950001435
+   },
+   {
+    "epoch": 2,
+    "loss": 0.31077531443579604,
+    "val_agreement": 0.8225900454598438,
+    "seconds": 110.05353119998472
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22211360814669576,
+    "val_agreement": 0.827369157244434,
+    "seconds": 166.37641840003198
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17215664416506893,
+    "val_agreement": 0.8284182305630027,
+    "seconds": 222.75204540003324
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14103121542465072,
+    "val_agreement": 0.8297004312856976,
+    "seconds": 283.2790434000199
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12166865856438724,
+    "val_agreement": 0.8297004312856976,
+    "seconds": 345.32966200000374
+   }
+  ],
+  "best_val_agreement": 0.8297004312856976,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 345.3335684000049,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed6": {
+  "config": {
+   "name": "full_s6",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 6,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6231927706395419,
+    "val_agreement": 0.8252710106072969,
+    "seconds": 53.85636210005032
+   },
+   {
+    "epoch": 2,
+    "loss": 0.310663677683254,
+    "val_agreement": 0.8355286163888566,
+    "seconds": 111.60594700003276
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22225246674380766,
+    "val_agreement": 0.8341298519640984,
+    "seconds": 168.78673950000666
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17163070229736957,
+    "val_agreement": 0.8345961067723511,
+    "seconds": 227.30554370000027
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14119974974187002,
+    "val_agreement": 0.833896724559972,
+    "seconds": 283.80802680004854
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12117870658959284,
+    "val_agreement": 0.8313323231145822,
+    "seconds": 339.8993224000442
+   }
+  ],
+  "best_val_agreement": 0.8355286163888566,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 339.89940090000164,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed7": {
+  "config": {
+   "name": "full_s7",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 7,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6227478917686412,
+    "val_agreement": 0.8215409721412752,
+    "seconds": 55.681924600037746
+   },
+   {
+    "epoch": 2,
+    "loss": 0.31036251249934155,
+    "val_agreement": 0.8302832497960135,
+    "seconds": 113.29080720001366
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2214912630009057,
+    "val_agreement": 0.8315654505187084,
+    "seconds": 170.38058480003383
+   },
+   {
+    "epoch": 4,
+    "loss": 0.17147670827555006,
+    "val_agreement": 0.8328476512414035,
+    "seconds": 229.9844207999995
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14123706869268726,
+    "val_agreement": 0.8297004312856976,
+    "seconds": 286.5862332000397
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12154774704495085,
+    "val_agreement": 0.8292341764774449,
+    "seconds": 341.5445459000184
+   }
+  ],
+  "best_val_agreement": 0.8328476512414035,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 341.54492380004376,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed8": {
+  "config": {
+   "name": "full_s8",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 8,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6241346593442522,
+    "val_agreement": 0.8276022846485604,
+    "seconds": 52.33126040000934
+   },
+   {
+    "epoch": 2,
+    "loss": 0.31044397215360203,
+    "val_agreement": 0.8327310875393402,
+    "seconds": 108.53863159997854
+   },
+   {
+    "epoch": 3,
+    "loss": 0.22225088374470037,
+    "val_agreement": 0.8352954889847302,
+    "seconds": 164.75311749998946
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1715838275282516,
+    "val_agreement": 0.8345961067723511,
+    "seconds": 221.14183460001368
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14159512756040804,
+    "val_agreement": 0.8355286163888566,
+    "seconds": 277.3263713999768
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12177318787476435,
+    "val_agreement": 0.8354120526867933,
+    "seconds": 333.99542089999886
+   }
+  ],
+  "best_val_agreement": 0.8355286163888566,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 333.99549830000615,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "statickd_seed9": {
+  "config": {
+   "name": "full_s9",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 9,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.6235326707129331,
+    "val_agreement": 0.8197925166103276,
+    "seconds": 56.30488479998894
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3095626852027711,
+    "val_agreement": 0.8281851031588763,
+    "seconds": 112.84653969999636
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2220166251854133,
+    "val_agreement": 0.831915141624898,
+    "seconds": 169.90771380002843
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1717754823637479,
+    "val_agreement": 0.8313323231145822,
+    "seconds": 226.15081660001306
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14106367233011186,
+    "val_agreement": 0.8328476512414035,
+    "seconds": 282.8355054000276
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12167986209904427,
+    "val_agreement": 0.8344795430702879,
+    "seconds": 338.5519670000067
+   }
+  ],
+  "best_val_agreement": 0.8344795430702879,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 339.0777069000178,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_gpt4o_cross_entropy_seed0": {
+  "config": {
+   "name": "gpt_ce_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 1.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.7651462512504246,
+    "val_agreement": 0.8058048723627462,
+    "seconds": 26.408559200004674
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8714319694500174,
+    "val_agreement": 0.8192096981000117,
+    "seconds": 52.831978200003505
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5826067819754732,
+    "val_agreement": 0.8251544469052338,
+    "seconds": 79.81577639997704
+   },
+   {
+    "epoch": 4,
+    "loss": 0.4219879372261145,
+    "val_agreement": 0.8241053735866651,
+    "seconds": 124.03578999999445
+   },
+   {
+    "epoch": 5,
+    "loss": 0.31659152800922963,
+    "val_agreement": 0.8255041380114232,
+    "seconds": 172.98925370001234
+   },
+   {
+    "epoch": 6,
+    "loss": 0.2594448339089194,
+    "val_agreement": 0.8263200839258655,
+    "seconds": 222.41929819999496
+   }
+  ],
+  "best_val_agreement": 0.8263200839258655,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 222.64686300000176,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_gpt4o_cross_entropy_seed1": {
+  "config": {
+   "name": "gpt_ce_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 1.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.7812028246771425,
+    "val_agreement": 0.8059214360648094,
+    "seconds": 47.35122940002475
+   },
+   {
+    "epoch": 2,
+    "loss": 0.876060115043667,
+    "val_agreement": 0.8186268795896958,
+    "seconds": 94.05903150001541
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5864548980673998,
+    "val_agreement": 0.8208415899288961,
+    "seconds": 140.94282360002398
+   },
+   {
+    "epoch": 4,
+    "loss": 0.42653950960489256,
+    "val_agreement": 0.8222403543536543,
+    "seconds": 187.77083069999935
+   },
+   {
+    "epoch": 5,
+    "loss": 0.3209750919633325,
+    "val_agreement": 0.8211912810350857,
+    "seconds": 222.53577439999208
+   },
+   {
+    "epoch": 6,
+    "loss": 0.2610757612293637,
+    "val_agreement": 0.8206084625247698,
+    "seconds": 251.99475710000843
+   }
+  ],
+  "best_val_agreement": 0.8222403543536543,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 251.99479660001816,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_gpt4o_cross_entropy_seed2": {
+  "config": {
+   "name": "gpt_ce_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 1.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.7721451703144429,
+    "val_agreement": 0.8091852197225784,
+    "seconds": 27.82297760003712
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8717695498451363,
+    "val_agreement": 0.8238722461825387,
+    "seconds": 61.551620099984575
+   },
+   {
+    "epoch": 3,
+    "loss": 0.580080644740286,
+    "val_agreement": 0.8260869565217391,
+    "seconds": 109.02279499999713
+   },
+   {
+    "epoch": 4,
+    "loss": 0.4247701601256381,
+    "val_agreement": 0.8271360298403078,
+    "seconds": 156.20516810001573
+   },
+   {
+    "epoch": 5,
+    "loss": 0.3213019202457742,
+    "val_agreement": 0.8274857209464973,
+    "seconds": 203.32774979999522
+   },
+   {
+    "epoch": 6,
+    "loss": 0.25988206276468107,
+    "val_agreement": 0.826669775032055,
+    "seconds": 250.5843518000329
+   }
+  ],
+  "best_val_agreement": 0.8274857209464973,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 250.58439450000878,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_hard_labels_seed0": {
+  "config": {
+   "name": "hard_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "hard",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7763039902107035,
+    "val_agreement": 0.8192096981000117,
+    "seconds": 50.38688700000057
+   },
+   {
+    "epoch": 2,
+    "loss": 0.4008025240323265,
+    "val_agreement": 0.8280685394568131,
+    "seconds": 107.4903287999914
+   },
+   {
+    "epoch": 3,
+    "loss": 0.26781045014221766,
+    "val_agreement": 0.8306329409022031,
+    "seconds": 163.76316729997052
+   },
+   {
+    "epoch": 4,
+    "loss": 0.18244393694033587,
+    "val_agreement": 0.8315654505187084,
+    "seconds": 220.43942249997053
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1273457652050701,
+    "val_agreement": 0.8298169949877608,
+    "seconds": 276.4681340000243
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0905376696448995,
+    "val_agreement": 0.8288844853712554,
+    "seconds": 333.83042030001525
+   }
+  ],
+  "best_val_agreement": 0.8315654505187084,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 333.8319303999888,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_hard_labels_seed1": {
+  "config": {
+   "name": "hard_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "hard",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.778044695829707,
+    "val_agreement": 0.8206084625247698,
+    "seconds": 54.7364002999966
+   },
+   {
+    "epoch": 2,
+    "loss": 0.40091900082746024,
+    "val_agreement": 0.824688192096981,
+    "seconds": 111.9145470999647
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2693215991019254,
+    "val_agreement": 0.8263200839258655,
+    "seconds": 168.2048102999688
+   },
+   {
+    "epoch": 4,
+    "loss": 0.18299792303321655,
+    "val_agreement": 0.8284182305630027,
+    "seconds": 225.4791336999624
+   },
+   {
+    "epoch": 5,
+    "loss": 0.12795895592141493,
+    "val_agreement": 0.8288844853712554,
+    "seconds": 281.7381104999804
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09097243393103051,
+    "val_agreement": 0.8267863387341182,
+    "seconds": 338.24293770000804
+   }
+  ],
+  "best_val_agreement": 0.8288844853712554,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 338.24534819996916,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_hard_labels_seed2": {
+  "config": {
+   "name": "hard_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "hard",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7759276822683829,
+    "val_agreement": 0.8202587714185803,
+    "seconds": 57.913797300017904
+   },
+   {
+    "epoch": 2,
+    "loss": 0.4002779776795179,
+    "val_agreement": 0.8320317053269611,
+    "seconds": 113.65369639999699
+   },
+   {
+    "epoch": 3,
+    "loss": 0.267537765882232,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 169.65053539996734
+   },
+   {
+    "epoch": 4,
+    "loss": 0.18355480993762235,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 230.90932639996754
+   },
+   {
+    "epoch": 5,
+    "loss": 0.12791136550503457,
+    "val_agreement": 0.82795197575475,
+    "seconds": 295.26721399999224
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09111895085319732,
+    "val_agreement": 0.8257372654155496,
+    "seconds": 360.16548540000804
+   }
+  ],
+  "best_val_agreement": 0.8320317053269611,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 360.1655713999644,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_hard_labels_seed3": {
+  "config": {
+   "name": "hard_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "hard",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7751390141313341,
+    "val_agreement": 0.8204918988227066,
+    "seconds": 58.79816710000159
+   },
+   {
+    "epoch": 2,
+    "loss": 0.40040600855104597,
+    "val_agreement": 0.8267863387341182,
+    "seconds": 113.36967240000376
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2674078679337142,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 168.4122160000261
+   },
+   {
+    "epoch": 4,
+    "loss": 0.18334012006224235,
+    "val_agreement": 0.8307495046042662,
+    "seconds": 229.46988049999345
+   },
+   {
+    "epoch": 5,
+    "loss": 0.12725283738688137,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 292.5566428999882
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09144335315787556,
+    "val_agreement": 0.8292341764774449,
+    "seconds": 356.0940919999848
+   }
+  ],
+  "best_val_agreement": 0.8310991957104558,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 356.0941909000394,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_hard_labels_seed4": {
+  "config": {
+   "name": "hard_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "hard",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7773559257064924,
+    "val_agreement": 0.8258538291176127,
+    "seconds": 55.09643099998357
+   },
+   {
+    "epoch": 2,
+    "loss": 0.4007933783397787,
+    "val_agreement": 0.8373936356218673,
+    "seconds": 112.29715619998751
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2671467225481191,
+    "val_agreement": 0.8369273808136146,
+    "seconds": 171.34291599999415
+   },
+   {
+    "epoch": 4,
+    "loss": 0.18205244326555733,
+    "val_agreement": 0.8390255274507519,
+    "seconds": 225.00174440001138
+   },
+   {
+    "epoch": 5,
+    "loss": 0.12743590952829387,
+    "val_agreement": 0.835878307495046,
+    "seconds": 276.5846507999813
+   },
+   {
+    "epoch": 6,
+    "loss": 0.09148213188204765,
+    "val_agreement": 0.8366942534094883,
+    "seconds": 335.22445300000254
+   }
+  ],
+  "best_val_agreement": 0.8390255274507519,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 335.2250570000033,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_idf_pooling_seed0": {
+  "config": {
+   "name": "idf_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.5,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5871831793209128,
+    "val_agreement": 0.8244550646928547,
+    "seconds": 42.63265110005159
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3003942689978284,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 86.70717180002248
+   },
+   {
+    "epoch": 3,
+    "loss": 0.21270416530186975,
+    "val_agreement": 0.8305163772001398,
+    "seconds": 130.89089830004377
+   },
+   {
+    "epoch": 4,
+    "loss": 0.16288637546680604,
+    "val_agreement": 0.8355286163888566,
+    "seconds": 173.30616390000796
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13352442622428864,
+    "val_agreement": 0.8324979601352139,
+    "seconds": 216.1802174000186
+   },
+   {
+    "epoch": 6,
+    "loss": 0.11430007223956146,
+    "val_agreement": 0.8302832497960135,
+    "seconds": 267.8392591000302
+   }
+  ],
+  "best_val_agreement": 0.8355286163888566,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 267.83960350003326,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_idf_pooling_seed1": {
+  "config": {
+   "name": "idf_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.5,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5888088315924742,
+    "val_agreement": 0.8237556824804756,
+    "seconds": 44.77223220001906
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3005076133894051,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 90.05159070005175
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2136933502148498,
+    "val_agreement": 0.8312157594125189,
+    "seconds": 135.3088711000164
+   },
+   {
+    "epoch": 4,
+    "loss": 0.16326880099850974,
+    "val_agreement": 0.8303998134980767,
+    "seconds": 177.30771700001787
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13348287262235664,
+    "val_agreement": 0.8344795430702879,
+    "seconds": 202.6033671000041
+   },
+   {
+    "epoch": 6,
+    "loss": 0.11440077014645647,
+    "val_agreement": 0.8316820142207717,
+    "seconds": 229.20100690005347
+   }
+  ],
+  "best_val_agreement": 0.8344795430702879,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 229.20104670000728,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "addition_idf_pooling_seed2": {
+  "config": {
+   "name": "idf_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.5,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5866631046522032,
+    "val_agreement": 0.8265532113299918,
+    "seconds": 80.8481133999885
+   },
+   {
+    "epoch": 2,
+    "loss": 0.3005120376521231,
+    "val_agreement": 0.8345961067723511,
+    "seconds": 235.1096859999816
+   },
+   {
+    "epoch": 3,
+    "loss": 0.21250771393335025,
+    "val_agreement": 0.835178925282667,
+    "seconds": 278.9146674000076
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1637833329157437,
+    "val_agreement": 0.8345961067723511,
+    "seconds": 324.1421962999739
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13379772804698115,
+    "val_agreement": 0.8308660683063294,
+    "seconds": 369.0312013999792
+   },
+   {
+    "epoch": 6,
+    "loss": 0.11497469446490753,
+    "val_agreement": 0.8303998134980767,
+    "seconds": 413.98918410000624
+   }
+  ],
+  "best_val_agreement": 0.835178925282667,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 413.9893934999709,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_mlp_head_seed0": {
+  "config": {
+   "name": "mlp_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 512,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.4986483514357064,
+    "val_agreement": 0.8231728639701597,
+    "seconds": 26.71863390004728
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2874584327858882,
+    "val_agreement": 0.8302832497960135,
+    "seconds": 65.64506080001593
+   },
+   {
+    "epoch": 3,
+    "loss": 0.20833143207146157,
+    "val_agreement": 0.8309826320083926,
+    "seconds": 112.29311349999625
+   },
+   {
+    "epoch": 4,
+    "loss": 0.16524890175043683,
+    "val_agreement": 0.8297004312856976,
+    "seconds": 160.7445101000485
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13985124865334514,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 207.66472630004864
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12270591050183575,
+    "val_agreement": 0.8322648327310875,
+    "seconds": 255.19904239999596
+   }
+  ],
+  "best_val_agreement": 0.8322648327310875,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 255.45245760004036,
+  "format": "embeddings_mlp",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_mlp_head_seed1": {
+  "config": {
+   "name": "mlp_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 512,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5003477496915443,
+    "val_agreement": 0.8258538291176127,
+    "seconds": 34.01428060000762
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2895697668937422,
+    "val_agreement": 0.8307495046042662,
+    "seconds": 76.8040134999901
+   },
+   {
+    "epoch": 3,
+    "loss": 0.20776351071106822,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 119.47771369997645
+   },
+   {
+    "epoch": 4,
+    "loss": 0.16518560313822958,
+    "val_agreement": 0.8317985779228348,
+    "seconds": 161.87658689997625
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13937291577303662,
+    "val_agreement": 0.8326145238372771,
+    "seconds": 204.49368610000238
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12310852588897457,
+    "val_agreement": 0.8316820142207717,
+    "seconds": 247.60083800001303
+   }
+  ],
+  "best_val_agreement": 0.8326145238372771,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 247.60090620000847,
+  "format": "embeddings_mlp",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_mlp_head_seed2": {
+  "config": {
+   "name": "mlp_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 512,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.4986041277977086,
+    "val_agreement": 0.8277188483506236,
+    "seconds": 44.74794489995111
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2890580622698505,
+    "val_agreement": 0.8324979601352139,
+    "seconds": 89.05327709997073
+   },
+   {
+    "epoch": 3,
+    "loss": 0.20804255708096267,
+    "val_agreement": 0.8342464156661615,
+    "seconds": 133.83299249998527
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1658818906488565,
+    "val_agreement": 0.8302832497960135,
+    "seconds": 178.76202729996294
+   },
+   {
+    "epoch": 5,
+    "loss": 0.14019557429683005,
+    "val_agreement": 0.8349457978785406,
+    "seconds": 223.39901949994965
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12281402409932803,
+    "val_agreement": 0.8337801608579088,
+    "seconds": 257.74893289996544
+   }
+  ],
+  "best_val_agreement": 0.8349457978785406,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 257.74898429994937,
+  "format": "embeddings_mlp",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_mlp_head_seed3": {
+  "config": {
+   "name": "mlp_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 512,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.4979788873518289,
+    "val_agreement": 0.8228231728639701,
+    "seconds": 37.13168280001264
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2898337420903019,
+    "val_agreement": 0.829350740179508,
+    "seconds": 83.0854709999985
+   },
+   {
+    "epoch": 3,
+    "loss": 0.20842699020461491,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 134.16186809999635
+   },
+   {
+    "epoch": 4,
+    "loss": 0.16599256516682231,
+    "val_agreement": 0.8306329409022031,
+    "seconds": 185.32914659997914
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1398528569627658,
+    "val_agreement": 0.8364611260053619,
+    "seconds": 235.22720379999373
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12375658179620856,
+    "val_agreement": 0.8333139060496562,
+    "seconds": 285.6819117999985
+   }
+  ],
+  "best_val_agreement": 0.8364611260053619,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 285.6819715999882,
+  "format": "embeddings_mlp",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_mlp_head_seed4": {
+  "config": {
+   "name": "mlp_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 512,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.49914557349588334,
+    "val_agreement": 0.8313323231145822,
+    "seconds": 51.193359500030056
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2887618921277679,
+    "val_agreement": 0.8365776897074251,
+    "seconds": 103.170641899982
+   },
+   {
+    "epoch": 3,
+    "loss": 0.20888016202384335,
+    "val_agreement": 0.8363445623032988,
+    "seconds": 153.79246650001733
+   },
+   {
+    "epoch": 4,
+    "loss": 0.16509010768347226,
+    "val_agreement": 0.8385592726424991,
+    "seconds": 204.5822377000004
+   },
+   {
+    "epoch": 5,
+    "loss": 0.13992814107677273,
+    "val_agreement": 0.839142091152815,
+    "seconds": 248.87010160001228
+   },
+   {
+    "epoch": 6,
+    "loss": 0.12271962724247862,
+    "val_agreement": 0.8385592726424991,
+    "seconds": 281.6649087999831
+   }
+  ],
+  "best_val_agreement": 0.839142091152815,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 281.664953999978,
+  "format": "embeddings_mlp",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_no_token_dropout_seed0": {
+  "config": {
+   "name": "no_tdrop_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5988407030694761,
+    "val_agreement": 0.8216575358433383,
+    "seconds": 57.74605499999598
+   },
+   {
+    "epoch": 2,
+    "loss": 0.27075394542813025,
+    "val_agreement": 0.8317985779228348,
+    "seconds": 117.46177890000399
+   },
+   {
+    "epoch": 3,
+    "loss": 0.17618029180056333,
+    "val_agreement": 0.8320317053269611,
+    "seconds": 180.05038339999737
+   },
+   {
+    "epoch": 4,
+    "loss": 0.12618871754010427,
+    "val_agreement": 0.831915141624898,
+    "seconds": 233.45698900002753
+   },
+   {
+    "epoch": 5,
+    "loss": 0.09776561526752696,
+    "val_agreement": 0.8331973423475929,
+    "seconds": 283.7231999000069
+   },
+   {
+    "epoch": 6,
+    "loss": 0.08077037306936534,
+    "val_agreement": 0.8286513579671291,
+    "seconds": 348.17262159998063
+   }
+  ],
+  "best_val_agreement": 0.8331973423475929,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 348.1804574999842,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_no_token_dropout_seed1": {
+  "config": {
+   "name": "no_tdrop_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5996590302866013,
+    "val_agreement": 0.8224734817577807,
+    "seconds": 72.15925970004173
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2713137343543078,
+    "val_agreement": 0.8283016668609395,
+    "seconds": 377.00649080000585
+   },
+   {
+    "epoch": 3,
+    "loss": 0.17691691135570758,
+    "val_agreement": 0.8286513579671291,
+    "seconds": 470.3046648000018
+   },
+   {
+    "epoch": 4,
+    "loss": 0.12619130146557772,
+    "val_agreement": 0.8310991957104558,
+    "seconds": 532.9481654000119
+   },
+   {
+    "epoch": 5,
+    "loss": 0.09820285864796681,
+    "val_agreement": 0.827369157244434,
+    "seconds": 597.7941159000038
+   },
+   {
+    "epoch": 6,
+    "loss": 0.08084985682071218,
+    "val_agreement": 0.8281851031588763,
+    "seconds": 664.3380538000492
+   }
+  ],
+  "best_val_agreement": 0.8310991957104558,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 664.3503791000112,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_no_token_dropout_seed2": {
+  "config": {
+   "name": "no_tdrop_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5977461500463807,
+    "val_agreement": 0.8276022846485604,
+    "seconds": 57.665261499991175
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2707014411780682,
+    "val_agreement": 0.8313323231145822,
+    "seconds": 109.34979649999877
+   },
+   {
+    "epoch": 3,
+    "loss": 0.17683234251433932,
+    "val_agreement": 0.8335470334537824,
+    "seconds": 159.11132909997832
+   },
+   {
+    "epoch": 4,
+    "loss": 0.12653278879198987,
+    "val_agreement": 0.8321482690290244,
+    "seconds": 208.4799725000048
+   },
+   {
+    "epoch": 5,
+    "loss": 0.09788329845589182,
+    "val_agreement": 0.8302832497960135,
+    "seconds": 241.97770569997374
+   },
+   {
+    "epoch": 6,
+    "loss": 0.08104613504746871,
+    "val_agreement": 0.8274857209464973,
+    "seconds": 268.5040867999778
+   }
+  ],
+  "best_val_agreement": 0.8335470334537824,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 268.50413399998797,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_no_token_dropout_seed3": {
+  "config": {
+   "name": "no_tdrop_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5980248830156993,
+    "val_agreement": 0.8257372654155496,
+    "seconds": 51.35806820000289
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2706748506386928,
+    "val_agreement": 0.8320317053269611,
+    "seconds": 109.02565010002581
+   },
+   {
+    "epoch": 3,
+    "loss": 0.17690984525532563,
+    "val_agreement": 0.8357617437929828,
+    "seconds": 162.66856970003573
+   },
+   {
+    "epoch": 4,
+    "loss": 0.12664852618146558,
+    "val_agreement": 0.8357617437929828,
+    "seconds": 213.78167650004616
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0980370462518383,
+    "val_agreement": 0.8337801608579088,
+    "seconds": 262.58834430004936
+   },
+   {
+    "epoch": 6,
+    "loss": 0.08101846459293742,
+    "val_agreement": 0.8341298519640984,
+    "seconds": 311.7614567000419
+   }
+  ],
+  "best_val_agreement": 0.8357617437929828,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 311.7614999000216,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_no_token_dropout_seed4": {
+  "config": {
+   "name": "no_tdrop_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5994340688725963,
+    "val_agreement": 0.8288844853712554,
+    "seconds": 44.215716400009114
+   },
+   {
+    "epoch": 2,
+    "loss": 0.2707571945001466,
+    "val_agreement": 0.8354120526867933,
+    "seconds": 88.796623000002
+   },
+   {
+    "epoch": 3,
+    "loss": 0.17701081784178185,
+    "val_agreement": 0.8393752185569414,
+    "seconds": 133.7510251000058
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1263352254483837,
+    "val_agreement": 0.8369273808136146,
+    "seconds": 178.17542740004137
+   },
+   {
+    "epoch": 5,
+    "loss": 0.09795978885224793,
+    "val_agreement": 0.8348292341764775,
+    "seconds": 220.40992450003978
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0808394388022803,
+    "val_agreement": 0.8334304697517193,
+    "seconds": 248.49174440000206
+   }
+  ],
+  "best_val_agreement": 0.8393752185569414,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 248.4917950000381,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_random_init_embeddings_seed0": {
+  "config": {
+   "name": "random_init_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "random",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.344346698096781,
+    "val_agreement": 0.6981000116563703,
+    "seconds": 167.42704829998547
+   },
+   {
+    "epoch": 2,
+    "loss": 0.6167684452093357,
+    "val_agreement": 0.7535843338384427,
+    "seconds": 261.8787419999717
+   },
+   {
+    "epoch": 3,
+    "loss": 0.4053359222841197,
+    "val_agreement": 0.7765473831448887,
+    "seconds": 333.1972023000126
+   },
+   {
+    "epoch": 4,
+    "loss": 0.2974090365478945,
+    "val_agreement": 0.7889031355635855,
+    "seconds": 409.5603812999907
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23175826469151778,
+    "val_agreement": 0.7928663014337335,
+    "seconds": 527.7547924999963
+   },
+   {
+    "epoch": 6,
+    "loss": 0.19094944274612544,
+    "val_agreement": 0.7940319384543653,
+    "seconds": 591.7488559000194
+   }
+  ],
+  "best_val_agreement": 0.7940319384543653,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 592.6758435000083,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_random_init_embeddings_seed1": {
+  "config": {
+   "name": "random_init_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "random",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.3493986793058392,
+    "val_agreement": 0.7053269611842872,
+    "seconds": 94.77068219997454
+   },
+   {
+    "epoch": 2,
+    "loss": 0.6211970872080266,
+    "val_agreement": 0.7564984263900222,
+    "seconds": 177.49227280000923
+   },
+   {
+    "epoch": 3,
+    "loss": 0.4098065806579414,
+    "val_agreement": 0.7720013987644248,
+    "seconds": 251.75956189999124
+   },
+   {
+    "epoch": 4,
+    "loss": 0.2995636698269437,
+    "val_agreement": 0.7829583867583635,
+    "seconds": 348.41540539998095
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23371937664687276,
+    "val_agreement": 0.7882037533512064,
+    "seconds": 413.250407799962
+   },
+   {
+    "epoch": 6,
+    "loss": 0.19200564921074162,
+    "val_agreement": 0.7876209348408906,
+    "seconds": 475.22400459996425
+   }
+  ],
+  "best_val_agreement": 0.7882037533512064,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 475.2251561000012,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_random_init_embeddings_seed2": {
+  "config": {
+   "name": "random_init_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "random",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.341665642364376,
+    "val_agreement": 0.7076582352255507,
+    "seconds": 61.10036240000045
+   },
+   {
+    "epoch": 2,
+    "loss": 0.6157924750047067,
+    "val_agreement": 0.7631425574076233,
+    "seconds": 120.83370459999423
+   },
+   {
+    "epoch": 3,
+    "loss": 0.40568172333080427,
+    "val_agreement": 0.7814430586315422,
+    "seconds": 210.27815889997873
+   },
+   {
+    "epoch": 4,
+    "loss": 0.2966738856596555,
+    "val_agreement": 0.7868049889264483,
+    "seconds": 291.4451655999874
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23303620527740387,
+    "val_agreement": 0.7901853362862804,
+    "seconds": 364.86635480000405
+   },
+   {
+    "epoch": 6,
+    "loss": 0.1914290917764818,
+    "val_agreement": 0.7947313206667443,
+    "seconds": 461.7809058999992
+   }
+  ],
+  "best_val_agreement": 0.7947313206667443,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 462.4168965999852,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_random_init_embeddings_seed3": {
+  "config": {
+   "name": "random_init_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "random",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.3433349894580613,
+    "val_agreement": 0.7068422893111085,
+    "seconds": 67.51702329999534
+   },
+   {
+    "epoch": 2,
+    "loss": 0.618138130422446,
+    "val_agreement": 0.7585965730271593,
+    "seconds": 136.87290190003114
+   },
+   {
+    "epoch": 3,
+    "loss": 0.40736299759721667,
+    "val_agreement": 0.7793449119944049,
+    "seconds": 207.5543913000147
+   },
+   {
+    "epoch": 4,
+    "loss": 0.299465899933757,
+    "val_agreement": 0.7911178459027859,
+    "seconds": 278.6587940999889
+   },
+   {
+    "epoch": 5,
+    "loss": 0.2320090087227795,
+    "val_agreement": 0.7962466487935657,
+    "seconds": 342.4830861000228
+   },
+   {
+    "epoch": 6,
+    "loss": 0.19134577835450592,
+    "val_agreement": 0.7962466487935657,
+    "seconds": 410.8270525999833
+   }
+  ],
+  "best_val_agreement": 0.7962466487935657,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 410.83304970001336,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_random_init_embeddings_seed4": {
+  "config": {
+   "name": "random_init_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "random",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.3483934359006966,
+    "val_agreement": 0.7061429070987295,
+    "seconds": 67.87885590002406
+   },
+   {
+    "epoch": 2,
+    "loss": 0.6197193833639614,
+    "val_agreement": 0.7577806271127171,
+    "seconds": 127.63661770004546
+   },
+   {
+    "epoch": 3,
+    "loss": 0.408449038192733,
+    "val_agreement": 0.7821424408439211,
+    "seconds": 191.0597404
+   },
+   {
+    "epoch": 4,
+    "loss": 0.2978413220431379,
+    "val_agreement": 0.791817228115165,
+    "seconds": 260.8131934000412
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23263540015614798,
+    "val_agreement": 0.795197575474997,
+    "seconds": 331.23489210003754
+   },
+   {
+    "epoch": 6,
+    "loss": 0.19075711239791157,
+    "val_agreement": 0.7972957221121343,
+    "seconds": 399.91896830004407
+   }
+  ],
+  "best_val_agreement": 0.7972957221121343,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 400.6543041000259,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_0_5_seed0": {
+  "config": {
+   "name": "tau0.5_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 0.5,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.1597600007145208,
+    "val_agreement": 0.8229397365660334,
+    "seconds": 30.229516999970656
+   },
+   {
+    "epoch": 2,
+    "loss": 0.08474423156868122,
+    "val_agreement": 0.82795197575475,
+    "seconds": 61.20421160000842
+   },
+   {
+    "epoch": 3,
+    "loss": 0.05655461972679068,
+    "val_agreement": 0.8285347942650658,
+    "seconds": 108.92008030001307
+   },
+   {
+    "epoch": 4,
+    "loss": 0.040230135477212894,
+    "val_agreement": 0.8307495046042662,
+    "seconds": 162.97650019999128
+   },
+   {
+    "epoch": 5,
+    "loss": 0.03095153341242587,
+    "val_agreement": 0.827369157244434,
+    "seconds": 210.306695199979
+   },
+   {
+    "epoch": 6,
+    "loss": 0.025099617582561046,
+    "val_agreement": 0.8264366476279287,
+    "seconds": 252.13257519999752
+   }
+  ],
+  "best_val_agreement": 0.8307495046042662,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 252.1402562999865,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_0_5_seed1": {
+  "config": {
+   "name": "tau0.5_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 0.5,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.16018757797316935,
+    "val_agreement": 0.8242219372887283,
+    "seconds": 54.62940209999215
+   },
+   {
+    "epoch": 2,
+    "loss": 0.08476534875902297,
+    "val_agreement": 0.82795197575475,
+    "seconds": 107.75476590002654
+   },
+   {
+    "epoch": 3,
+    "loss": 0.05686739148347745,
+    "val_agreement": 0.826669775032055,
+    "seconds": 151.50109590002103
+   },
+   {
+    "epoch": 4,
+    "loss": 0.04031937233188259,
+    "val_agreement": 0.8280685394568131,
+    "seconds": 183.97471229999792
+   },
+   {
+    "epoch": 5,
+    "loss": 0.03090328050089246,
+    "val_agreement": 0.8321482690290244,
+    "seconds": 211.3150327000185
+   },
+   {
+    "epoch": 6,
+    "loss": 0.025147845759464795,
+    "val_agreement": 0.8298169949877608,
+    "seconds": 237.32313870004145
+   }
+  ],
+  "best_val_agreement": 0.8321482690290244,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 237.32800330000464,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_0_5_seed2": {
+  "config": {
+   "name": "tau0.5_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 0.5,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.15968096501399803,
+    "val_agreement": 0.8242219372887283,
+    "seconds": 26.0945134999929
+   },
+   {
+    "epoch": 2,
+    "loss": 0.08474613799114876,
+    "val_agreement": 0.8315654505187084,
+    "seconds": 50.03520199999912
+   },
+   {
+    "epoch": 3,
+    "loss": 0.056498413199595816,
+    "val_agreement": 0.8323813964331507,
+    "seconds": 73.85027979995357
+   },
+   {
+    "epoch": 4,
+    "loss": 0.04054664508824249,
+    "val_agreement": 0.8308660683063294,
+    "seconds": 101.75851439998951
+   },
+   {
+    "epoch": 5,
+    "loss": 0.031018951397288608,
+    "val_agreement": 0.8285347942650658,
+    "seconds": 142.99958020000486
+   },
+   {
+    "epoch": 6,
+    "loss": 0.025349527734418172,
+    "val_agreement": 0.8265532113299918,
+    "seconds": 183.66194639995228
+   }
+  ],
+  "best_val_agreement": 0.8323813964331507,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 183.6651259000064,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_0_5_seed3": {
+  "config": {
+   "name": "tau0.5_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 0.5,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.15951615959718776,
+    "val_agreement": 0.8243385009907914,
+    "seconds": 42.58741989999544
+   },
+   {
+    "epoch": 2,
+    "loss": 0.08470851136865734,
+    "val_agreement": 0.8280685394568131,
+    "seconds": 84.92857169994386
+   },
+   {
+    "epoch": 3,
+    "loss": 0.05657297671597621,
+    "val_agreement": 0.8326145238372771,
+    "seconds": 112.4399477999541
+   },
+   {
+    "epoch": 4,
+    "loss": 0.04053906306545334,
+    "val_agreement": 0.8321482690290244,
+    "seconds": 139.05018399999244
+   },
+   {
+    "epoch": 5,
+    "loss": 0.030913057787443566,
+    "val_agreement": 0.8324979601352139,
+    "seconds": 167.68310309998924
+   },
+   {
+    "epoch": 6,
+    "loss": 0.025158796692696835,
+    "val_agreement": 0.8287679216691922,
+    "seconds": 209.62115959997755
+   }
+  ],
+  "best_val_agreement": 0.8326145238372771,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 209.62149819999468,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_0_5_seed4": {
+  "config": {
+   "name": "tau0.5_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 0.5,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.15996418073240462,
+    "val_agreement": 0.8302832497960135,
+    "seconds": 41.17173930001445
+   },
+   {
+    "epoch": 2,
+    "loss": 0.08472624215773161,
+    "val_agreement": 0.8383261452383728,
+    "seconds": 67.93128950003302
+   },
+   {
+    "epoch": 3,
+    "loss": 0.05637573422266692,
+    "val_agreement": 0.835878307495046,
+    "seconds": 93.003299300035
+   },
+   {
+    "epoch": 4,
+    "loss": 0.040123492257023184,
+    "val_agreement": 0.8369273808136146,
+    "seconds": 117.10354350000853
+   },
+   {
+    "epoch": 5,
+    "loss": 0.030907333198780935,
+    "val_agreement": 0.8337801608579088,
+    "seconds": 149.15009120001923
+   },
+   {
+    "epoch": 6,
+    "loss": 0.025282330623534337,
+    "val_agreement": 0.8333139060496562,
+    "seconds": 190.19750330003444
+   }
+  ],
+  "best_val_agreement": 0.8383261452383728,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 190.19754540000577,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_2_seed0": {
+  "config": {
+   "name": "tau2_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 2.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6312550735545148,
+    "val_agreement": 0.8132649492947897,
+    "seconds": 41.61254480003845
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9514989389710895,
+    "val_agreement": 0.8237556824804756,
+    "seconds": 75.28159810003126
+   },
+   {
+    "epoch": 3,
+    "loss": 0.7853679072006979,
+    "val_agreement": 0.8284182305630027,
+    "seconds": 100.87764309998602
+   },
+   {
+    "epoch": 4,
+    "loss": 0.6832713978627226,
+    "val_agreement": 0.8249213195011074,
+    "seconds": 127.96557950001443
+   },
+   {
+    "epoch": 5,
+    "loss": 0.6125604289987421,
+    "val_agreement": 0.8276022846485604,
+    "seconds": 170.01226460002363
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5601649873326547,
+    "val_agreement": 0.8257372654155496,
+    "seconds": 211.5049083000049
+   }
+  ],
+  "best_val_agreement": 0.8284182305630027,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 211.504948900023,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_2_seed1": {
+  "config": {
+   "name": "tau2_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 2.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.635574064113932,
+    "val_agreement": 0.8139643315071686,
+    "seconds": 41.26770219998434
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9528586458282422,
+    "val_agreement": 0.8213078447371489,
+    "seconds": 82.3384936999646
+   },
+   {
+    "epoch": 3,
+    "loss": 0.7867129587279964,
+    "val_agreement": 0.8220072269495279,
+    "seconds": 108.38034949998837
+   },
+   {
+    "epoch": 4,
+    "loss": 0.6846029010713514,
+    "val_agreement": 0.8196759529082643,
+    "seconds": 133.15165670000715
+   },
+   {
+    "epoch": 5,
+    "loss": 0.6137702221632774,
+    "val_agreement": 0.8235225550763492,
+    "seconds": 156.74591529997997
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5605004946097395,
+    "val_agreement": 0.8215409721412752,
+    "seconds": 183.8147786000045
+   }
+  ],
+  "best_val_agreement": 0.8235225550763492,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 183.81481939996593,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_2_seed2": {
+  "config": {
+   "name": "tau2_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 2.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6290971416589792,
+    "val_agreement": 0.8138477678051055,
+    "seconds": 27.611718200030737
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9525239829457076,
+    "val_agreement": 0.8248047557990442,
+    "seconds": 53.10684329998912
+   },
+   {
+    "epoch": 3,
+    "loss": 0.7855031702875486,
+    "val_agreement": 0.8277188483506236,
+    "seconds": 78.44922319997568
+   },
+   {
+    "epoch": 4,
+    "loss": 0.6839997997455021,
+    "val_agreement": 0.8264366476279287,
+    "seconds": 119.87542050000047
+   },
+   {
+    "epoch": 5,
+    "loss": 0.614596487260602,
+    "val_agreement": 0.8267863387341182,
+    "seconds": 161.2856859000167
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5616586595141068,
+    "val_agreement": 0.824688192096981,
+    "seconds": 202.47998140001437
+   }
+  ],
+  "best_val_agreement": 0.8277188483506236,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 202.4800231999834,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_2_seed3": {
+  "config": {
+   "name": "tau2_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 2.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6297567376603055,
+    "val_agreement": 0.8130318218906633,
+    "seconds": 42.852278999984264
+   },
+   {
+    "epoch": 2,
+    "loss": 0.9520815804112491,
+    "val_agreement": 0.8242219372887283,
+    "seconds": 85.18629529996542
+   },
+   {
+    "epoch": 3,
+    "loss": 0.785810693967821,
+    "val_agreement": 0.8264366476279287,
+    "seconds": 125.2052732000011
+   },
+   {
+    "epoch": 4,
+    "loss": 0.6846908556394551,
+    "val_agreement": 0.82795197575475,
+    "seconds": 150.69953809998697
+   },
+   {
+    "epoch": 5,
+    "loss": 0.6138332576027211,
+    "val_agreement": 0.82795197575475,
+    "seconds": 177.15641049999977
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5626012757798742,
+    "val_agreement": 0.8256207017134864,
+    "seconds": 203.02584009995917
+   }
+  ],
+  "best_val_agreement": 0.82795197575475,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 203.02590329997474,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_2_seed4": {
+  "config": {
+   "name": "tau2_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 2.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6331880248715154,
+    "val_agreement": 0.8169949877608113,
+    "seconds": 25.3896958999685
+   },
+   {
+    "epoch": 2,
+    "loss": 0.952050911057199,
+    "val_agreement": 0.8245716283949178,
+    "seconds": 51.27325179998297
+   },
+   {
+    "epoch": 3,
+    "loss": 0.7857426593641449,
+    "val_agreement": 0.8235225550763492,
+    "seconds": 77.32140429998981
+   },
+   {
+    "epoch": 4,
+    "loss": 0.6822866820001801,
+    "val_agreement": 0.82538757430936,
+    "seconds": 116.19022059999406
+   },
+   {
+    "epoch": 5,
+    "loss": 0.6137599516874862,
+    "val_agreement": 0.8251544469052338,
+    "seconds": 158.8103616000153
+   },
+   {
+    "epoch": 6,
+    "loss": 0.5612766768905387,
+    "val_agreement": 0.8239888098846019,
+    "seconds": 200.61146839999128
+   }
+  ],
+  "best_val_agreement": 0.82538757430936,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 200.61152929998934,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_4_seed0": {
+  "config": {
+   "name": "tau4_s0",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 4.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.621081925711986,
+    "val_agreement": 0.7949644480708707,
+    "seconds": 40.78369279997423
+   },
+   {
+    "epoch": 2,
+    "loss": 1.0784286265555867,
+    "val_agreement": 0.8058048723627462,
+    "seconds": 82.33764719997998
+   },
+   {
+    "epoch": 3,
+    "loss": 0.9374039613628475,
+    "val_agreement": 0.8119827485720946,
+    "seconds": 121.70611490000738
+   },
+   {
+    "epoch": 4,
+    "loss": 0.8497024638811234,
+    "val_agreement": 0.8123324396782842,
+    "seconds": 145.6844292000169
+   },
+   {
+    "epoch": 5,
+    "loss": 0.7876172601819094,
+    "val_agreement": 0.8174612425690639,
+    "seconds": 170.4727982999757
+   },
+   {
+    "epoch": 6,
+    "loss": 0.740206737231152,
+    "val_agreement": 0.8183937521855694,
+    "seconds": 194.60914249997586
+   }
+  ],
+  "best_val_agreement": 0.8183937521855694,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 194.84813509997912,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_4_seed1": {
+  "config": {
+   "name": "tau4_s1",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 4.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6253572414011574,
+    "val_agreement": 0.8016085790884718,
+    "seconds": 25.71113430004334
+   },
+   {
+    "epoch": 2,
+    "loss": 1.0799708474628595,
+    "val_agreement": 0.8108171115514629,
+    "seconds": 53.48354330001166
+   },
+   {
+    "epoch": 3,
+    "loss": 0.9376212835009328,
+    "val_agreement": 0.8125655670824106,
+    "seconds": 95.43754100002116
+   },
+   {
+    "epoch": 4,
+    "loss": 0.8505618743319967,
+    "val_agreement": 0.8115164937638419,
+    "seconds": 138.1584196999902
+   },
+   {
+    "epoch": 5,
+    "loss": 0.788823299491576,
+    "val_agreement": 0.814780277421611,
+    "seconds": 180.6695575999911
+   },
+   {
+    "epoch": 6,
+    "loss": 0.7397711180463385,
+    "val_agreement": 0.8125655670824106,
+    "seconds": 230.69183040002827
+   }
+  ],
+  "best_val_agreement": 0.814780277421611,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 230.691894699994,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_4_seed2": {
+  "config": {
+   "name": "tau4_s2",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 4.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6190463293792468,
+    "val_agreement": 0.7956638302832498,
+    "seconds": 40.7339586999733
+   },
+   {
+    "epoch": 2,
+    "loss": 1.0800393952798557,
+    "val_agreement": 0.808952092318452,
+    "seconds": 82.06130189995747
+   },
+   {
+    "epoch": 3,
+    "loss": 0.9375881141074858,
+    "val_agreement": 0.8173446788670008,
+    "seconds": 123.92514949996257
+   },
+   {
+    "epoch": 4,
+    "loss": 0.8500403573587846,
+    "val_agreement": 0.8148968411236741,
+    "seconds": 171.37465469999006
+   },
+   {
+    "epoch": 5,
+    "loss": 0.7894312141812997,
+    "val_agreement": 0.8185103158876326,
+    "seconds": 209.4966714999755
+   },
+   {
+    "epoch": 6,
+    "loss": 0.7416371823691199,
+    "val_agreement": 0.8193262618020748,
+    "seconds": 244.43190609995509
+   }
+  ],
+  "best_val_agreement": 0.8193262618020748,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 244.7046426999732,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_4_seed3": {
+  "config": {
+   "name": "tau4_s3",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 4.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6199778461296765,
+    "val_agreement": 0.7969460310059447,
+    "seconds": 37.10776059998898
+   },
+   {
+    "epoch": 2,
+    "loss": 1.0784844089390553,
+    "val_agreement": 0.8082527101060729,
+    "seconds": 85.97362850001082
+   },
+   {
+    "epoch": 3,
+    "loss": 0.937551563078762,
+    "val_agreement": 0.8125655670824106,
+    "seconds": 135.07338249997701
+   },
+   {
+    "epoch": 4,
+    "loss": 0.8506166676551887,
+    "val_agreement": 0.8140808952092319,
+    "seconds": 183.80720430001384
+   },
+   {
+    "epoch": 5,
+    "loss": 0.788621484944498,
+    "val_agreement": 0.8144305863154214,
+    "seconds": 231.74160209996626
+   },
+   {
+    "epoch": 6,
+    "loss": 0.7423893747155876,
+    "val_agreement": 0.8179274973773167,
+    "seconds": 278.55782699998235
+   }
+  ],
+  "best_val_agreement": 0.8179274973773167,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 278.8119752999628,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "ablation_tau_4_seed4": {
+  "config": {
+   "name": "tau4_s4",
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 4.0,
+   "token_dropout": 0.2,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.621998257965991,
+    "val_agreement": 0.797761976920387,
+    "seconds": 47.54553580004722
+   },
+   {
+    "epoch": 2,
+    "loss": 1.0797352717255029,
+    "val_agreement": 0.8091852197225784,
+    "seconds": 96.2095840999973
+   },
+   {
+    "epoch": 3,
+    "loss": 0.9372235616066514,
+    "val_agreement": 0.8131483855927264,
+    "seconds": 144.23807210003724
+   },
+   {
+    "epoch": 4,
+    "loss": 0.8491977420225086,
+    "val_agreement": 0.8140808952092319,
+    "seconds": 192.11660170002142
+   },
+   {
+    "epoch": 5,
+    "loss": 0.7887741057730844,
+    "val_agreement": 0.8140808952092319,
+    "seconds": 238.40599300002214
+   },
+   {
+    "epoch": 6,
+    "loss": 0.7417000128918108,
+    "val_agreement": 0.8148968411236741,
+    "seconds": 276.1408115000231
+   }
+  ],
+  "best_val_agreement": 0.8148968411236741,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "train_seconds": 276.4491711000446,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "distilmbert_kd": {
+  "name": "distilmbert_kd",
+  "base": "distilbert/distilbert-base-multilingual-cased",
+  "sources": [
+   "emmediatopic",
+   "ccnews",
+   "ccnews_extra"
+  ],
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 5e-05,
+  "max_length": 256,
+  "temperature": 1.0,
+  "val_fraction": 0.03,
+  "seed": 0,
+  "history": [
+   {
+    "epoch": 1,
+    "val_agreement": 0.8157127870381163,
+    "seconds": 2246.485764900048
+   },
+   {
+    "epoch": 2,
+    "val_agreement": 0.8300501223918871,
+    "seconds": 4598.716811500024
+   }
+  ],
+  "best_val_agreement": 0.8300501223918871,
+  "train_seconds": 4599.322213800042,
+  "onnx_vs_pytorch_agreement_dev200": 1.0
+ },
+ "distilmbert_kd_512_tokens": {
+  "name": "distilmbert_kd_len512",
+  "base": "distilbert/distilbert-base-multilingual-cased",
+  "sources": [
+   "emmediatopic",
+   "ccnews",
+   "ccnews_extra"
+  ],
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 5e-05,
+  "max_length": 512,
+  "temperature": 1.0,
+  "val_fraction": 0.03,
+  "seed": 0,
+  "grad_accum": 4,
+  "history": [
+   {
+    "epoch": 1,
+    "val_agreement": 0.8342464156661615,
+    "seconds": 5642.318220099987
+   },
+   {
+    "epoch": 2,
+    "val_agreement": 0.8478843688075534,
+    "seconds": 11382.677237800002
+   }
+  ],
+  "best_val_agreement": 0.8478843688075534,
+  "train_seconds": 11383.70965949999,
+  "oom_retried_steps": 0,
+  "oom_skipped_steps": 0,
+  "onnx_vs_pytorch_agreement_dev200": 1.0
+ },
+ "minilm_l6_kd": {
+  "name": "minilm_kd_t1",
+  "base": "nreimers/mMiniLMv2-L6-H384-distilled-from-XLMR-Large",
+  "sources": [
+   "emmediatopic",
+   "ccnews",
+   "ccnews_extra"
+  ],
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 5e-05,
+  "max_length": 256,
+  "temperature": 1.0,
+  "val_fraction": 0.03,
+  "seed": 0,
+  "history": [
+   {
+    "epoch": 1,
+    "val_agreement": 0.8312157594125189,
+    "seconds": 1188.9400645000278
+   },
+   {
+    "epoch": 2,
+    "val_agreement": 0.8432218207250263,
+    "seconds": 2399.382380600029
+   }
+  ],
+  "best_val_agreement": 0.8432218207250263,
+  "train_seconds": 2399.9360451000393,
+  "onnx_vs_pytorch_agreement_dev200": 0.995
+ },
+ "minilm_l6_kd_512_tokens": {
+  "name": "minilm_kd_t1_len512",
+  "base": "nreimers/mMiniLMv2-L6-H384-distilled-from-XLMR-Large",
+  "sources": [
+   "emmediatopic",
+   "ccnews",
+   "ccnews_extra"
+  ],
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 5e-05,
+  "max_length": 512,
+  "temperature": 1.0,
+  "val_fraction": 0.03,
+  "seed": 0,
+  "grad_accum": 4,
+  "history": [
+   {
+    "epoch": 1,
+    "val_agreement": 0.8525469168900804,
+    "seconds": 4125.189882600011
+   },
+   {
+    "epoch": 2,
+    "val_agreement": 0.8667676885417881,
+    "seconds": 8558.344494899997
+   }
+  ],
+  "best_val_agreement": 0.8667676885417881,
+  "train_seconds": 8560.251380900008,
+  "oom_retried_steps": 0,
+  "oom_skipped_steps": 0,
+  "onnx_vs_pytorch_agreement_dev200": 1.0
+ },
+ "minilm_l6_kd_tau2": {
+  "name": "minilm_kd_t2",
+  "base": "nreimers/mMiniLMv2-L6-H384-distilled-from-XLMR-Large",
+  "sources": [
+   "emmediatopic",
+   "ccnews",
+   "ccnews_extra"
+  ],
+  "epochs": 2,
+  "batch_size": 32,
+  "lr": 5e-05,
+  "max_length": 256,
+  "temperature": 2.0,
+  "val_fraction": 0.03,
+  "seed": 0,
+  "history": [
+   {
+    "epoch": 1,
+    "val_agreement": 0.8334304697517193,
+    "seconds": 1153.9708093999652
+   },
+   {
+    "epoch": 2,
+    "val_agreement": 0.8427555659167735,
+    "seconds": 2353.4993051000056
+   }
+  ],
+  "best_val_agreement": 0.8427555659167735,
+  "train_seconds": 2354.159585599962,
+  "onnx_vs_pytorch_agreement_dev200": 1.0
+ },
+ "model2vec_classifier_kd": {
+  "name": "model2vec_clf",
+  "base_embeddings": "minishlab/potion-multilingual-128M",
+  "model2vec_version": "0.9.0",
+  "labels": "teacher arg-max (hard)",
+  "train_docs": 285999,
+  "seed": 0,
+  "settings": "library defaults: n_layers=1, hidden_dim=512, learned token weights, fine-tuned embeddings, lr=1e-3, early stopping (patience 5) on a 10% validation split, max 512 tokens",
+  "train_seconds": 1194.5,
+  "device": "auto",
+  "eval": {
+   "dev": {
+    "macro_f1": 0.74363,
+    "accuracy": 0.78,
+    "n": 1000
+   },
+   "heldout": {
+    "macro_f1": 0.77571,
+    "accuracy": 0.80452,
+    "n": 12554
+   },
+   "test": {
+    "macro_f1": 0.54692,
+    "accuracy": 0.64171,
+    "n": 12744
+   }
+  }
+ },
+ "sdstyle_kd_0_27b_seed0": {
+  "config": {
+   "name": "sdstyle_large_s0",
+   "seed": 0,
+   "dim": 128,
+   "buckets": 1600000,
+   "hidden": 1024,
+   "init_std": 0.1,
+   "dropout": 0.1,
+   "token_dropout": 0.2,
+   "temperature": 1.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.01,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "base": "minishlab/potion-multilingual-128M"
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.807841619314221,
+    "val_agreement": 0.7890196992656486,
+    "seconds": 67.04118310000194
+   },
+   {
+    "epoch": 2,
+    "loss": 0.12003047557063762,
+    "val_agreement": 0.7914675370089754,
+    "seconds": 134.3708925000028
+   },
+   {
+    "epoch": 3,
+    "loss": 0.0669563465446997,
+    "val_agreement": 0.7842405874810584,
+    "seconds": 202.48167920000196
+   },
+   {
+    "epoch": 4,
+    "loss": 0.0522621132927226,
+    "val_agreement": 0.7919337918172281,
+    "seconds": 268.2429271000001
+   },
+   {
+    "epoch": 5,
+    "loss": 0.04359012571978759,
+    "val_agreement": 0.7911178459027859,
+    "seconds": 336.0881079000028
+   },
+   {
+    "epoch": 6,
+    "loss": 0.03755949846140948,
+    "val_agreement": 0.7901853362862804,
+    "seconds": 403.0370170000024
+   }
+  ],
+  "best_val_agreement": 0.7919337918172281,
+  "best_epoch": 4,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "vocab_size": 500353,
+  "embedding_parameters": 268845184,
+  "head_parameters": 149521,
+  "peak_gpu_mb": 3350.91748046875,
+  "train_seconds": 403.0373184000018,
+  "format": "sdstyle_dan_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024,
+  "buckets": 1600000,
+  "dim": 128
+ },
+ "sdstyle_kd_0_27b_seed1": {
+  "config": {
+   "name": "sdstyle_large_s1",
+   "seed": 1,
+   "dim": 128,
+   "buckets": 1600000,
+   "hidden": 1024,
+   "init_std": 0.1,
+   "dropout": 0.1,
+   "token_dropout": 0.2,
+   "temperature": 1.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.01,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "base": "minishlab/potion-multilingual-128M"
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8154033895669635,
+    "val_agreement": 0.7824921319501107,
+    "seconds": 68.4822239999994
+   },
+   {
+    "epoch": 2,
+    "loss": 0.12211494903064264,
+    "val_agreement": 0.7876209348408906,
+    "seconds": 137.8866474000024
+   },
+   {
+    "epoch": 3,
+    "loss": 0.06685574053961614,
+    "val_agreement": 0.7974122858141974,
+    "seconds": 208.19847780000055
+   },
+   {
+    "epoch": 4,
+    "loss": 0.052071166749533056,
+    "val_agreement": 0.7843571511831215,
+    "seconds": 276.81985740000164
+   },
+   {
+    "epoch": 5,
+    "loss": 0.04372567788946619,
+    "val_agreement": 0.7878540622450169,
+    "seconds": 345.99071110000295
+   },
+   {
+    "epoch": 6,
+    "loss": 0.037380539987495846,
+    "val_agreement": 0.7958969576873761,
+    "seconds": 415.1087839000029
+   }
+  ],
+  "best_val_agreement": 0.7974122858141974,
+  "best_epoch": 3,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "vocab_size": 500353,
+  "embedding_parameters": 268845184,
+  "head_parameters": 149521,
+  "peak_gpu_mb": 3350.91748046875,
+  "train_seconds": 415.10903090000284,
+  "format": "sdstyle_dan_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024,
+  "buckets": 1600000,
+  "dim": 128
+ },
+ "sdstyle_kd_0_27b_seed2": {
+  "config": {
+   "name": "sdstyle_large_s2",
+   "seed": 2,
+   "dim": 128,
+   "buckets": 1600000,
+   "hidden": 1024,
+   "init_std": 0.1,
+   "dropout": 0.1,
+   "token_dropout": 0.2,
+   "temperature": 1.0,
+   "epochs": 6,
+   "batch_size": 64,
+   "lr_emb": 0.01,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "base": "minishlab/potion-multilingual-128M"
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8130971186230905,
+    "val_agreement": 0.7926331740296072,
+    "seconds": 70.40449879999869
+   },
+   {
+    "epoch": 2,
+    "loss": 0.12102037367127735,
+    "val_agreement": 0.7940319384543653,
+    "seconds": 141.88307929999792
+   },
+   {
+    "epoch": 3,
+    "loss": 0.06679903783409563,
+    "val_agreement": 0.789252826669775,
+    "seconds": 213.01236849999987
+   },
+   {
+    "epoch": 4,
+    "loss": 0.05189803317013009,
+    "val_agreement": 0.7975288495162607,
+    "seconds": 282.2903034999981
+   },
+   {
+    "epoch": 5,
+    "loss": 0.04337462090320256,
+    "val_agreement": 0.7979951043245134,
+    "seconds": 353.9027524999983
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0374719930076082,
+    "val_agreement": 0.7927497377316703,
+    "seconds": 425.4025255999986
+   }
+  ],
+  "best_val_agreement": 0.7979951043245134,
+  "best_epoch": 5,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "vocab_size": 500353,
+  "embedding_parameters": 268845184,
+  "head_parameters": 149521,
+  "peak_gpu_mb": 3350.91748046875,
+  "train_seconds": 425.40275159999874,
+  "format": "sdstyle_dan_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024,
+  "buckets": 1600000,
+  "dim": 128
+ },
+ "sdstyle_kd_0_13b_seed0": {
+  "config": {
+   "name": "sdstyle_small_s0",
+   "seed": 0,
+   "dim": 128,
+   "buckets": 524288,
+   "hidden": 256,
+   "init_std": 0.1,
+   "dropout": 0.1,
+   "token_dropout": 0.2,
+   "temperature": 1.0,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.01,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "base": "minishlab/potion-multilingual-128M"
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.884728482291343,
+    "val_agreement": 0.7803939853129735,
+    "seconds": 64.70954699999857
+   },
+   {
+    "epoch": 2,
+    "loss": 0.14199540796756305,
+    "val_agreement": 0.7913509733069122,
+    "seconds": 130.6993810999993
+   },
+   {
+    "epoch": 3,
+    "loss": 0.07652317922404203,
+    "val_agreement": 0.7866884252243851,
+    "seconds": 196.45417599999928
+   },
+   {
+    "epoch": 4,
+    "loss": 0.06288430523892317,
+    "val_agreement": 0.7831915141624898,
+    "seconds": 261.73580779999975
+   },
+   {
+    "epoch": 5,
+    "loss": 0.054926600244049245,
+    "val_agreement": 0.7897190814780277,
+    "seconds": 326.49056749999727
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0487841872806112,
+    "val_agreement": 0.7863387341181955,
+    "seconds": 391.7396149999986
+   },
+   {
+    "epoch": 7,
+    "loss": 0.04436736805282832,
+    "val_agreement": 0.789835645180091,
+    "seconds": 457.6731061999999
+   },
+   {
+    "epoch": 8,
+    "loss": 0.04065374328368474,
+    "val_agreement": 0.7910012822007227,
+    "seconds": 522.4105017999973
+   },
+   {
+    "epoch": 9,
+    "loss": 0.03787278278331549,
+    "val_agreement": 0.7925166103275441,
+    "seconds": 587.7148564999989
+   },
+   {
+    "epoch": 10,
+    "loss": 0.035000417834937736,
+    "val_agreement": 0.7928663014337335,
+    "seconds": 653.2454698000001
+   }
+  ],
+  "best_val_agreement": 0.7928663014337335,
+  "best_epoch": 10,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "vocab_size": 500353,
+  "embedding_parameters": 131154048,
+  "head_parameters": 37393,
+  "peak_gpu_mb": 1766.9375,
+  "train_seconds": 653.5649998999979,
+  "format": "sdstyle_dan_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024,
+  "buckets": 524288,
+  "dim": 128
+ },
+ "sdstyle_kd_0_13b_seed1": {
+  "config": {
+   "name": "sdstyle_small_s1",
+   "seed": 1,
+   "dim": 128,
+   "buckets": 524288,
+   "hidden": 256,
+   "init_std": 0.1,
+   "dropout": 0.1,
+   "token_dropout": 0.2,
+   "temperature": 1.0,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.01,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "base": "minishlab/potion-multilingual-128M"
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8854963025623992,
+    "val_agreement": 0.7816761860356685,
+    "seconds": 66.09786539999914
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1442378228268125,
+    "val_agreement": 0.7817927497377317,
+    "seconds": 133.7298652999998
+   },
+   {
+    "epoch": 3,
+    "loss": 0.07839844043675619,
+    "val_agreement": 0.7884368807553328,
+    "seconds": 201.39328620000015
+   },
+   {
+    "epoch": 4,
+    "loss": 0.06387028275603487,
+    "val_agreement": 0.786571861522322,
+    "seconds": 268.4703617000014
+   },
+   {
+    "epoch": 5,
+    "loss": 0.05581875760486434,
+    "val_agreement": 0.7893693903718382,
+    "seconds": 335.09692300000097
+   },
+   {
+    "epoch": 6,
+    "loss": 0.04973804514320506,
+    "val_agreement": 0.7922834829234177,
+    "seconds": 402.3186128999987
+   },
+   {
+    "epoch": 7,
+    "loss": 0.04462202343132208,
+    "val_agreement": 0.7906515910945332,
+    "seconds": 470.2937219000014
+   },
+   {
+    "epoch": 8,
+    "loss": 0.04061788113475753,
+    "val_agreement": 0.7964797761976921,
+    "seconds": 536.4228934999992
+   },
+   {
+    "epoch": 9,
+    "loss": 0.037511299668549526,
+    "val_agreement": 0.7889031355635855,
+    "seconds": 604.2149331
+   },
+   {
+    "epoch": 10,
+    "loss": 0.03516635803886559,
+    "val_agreement": 0.7948478843688076,
+    "seconds": 671.2398986000007
+   }
+  ],
+  "best_val_agreement": 0.7964797761976921,
+  "best_epoch": 8,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "vocab_size": 500353,
+  "embedding_parameters": 131154048,
+  "head_parameters": 37393,
+  "peak_gpu_mb": 1766.9375,
+  "train_seconds": 671.2401374000001,
+  "format": "sdstyle_dan_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024,
+  "buckets": 524288,
+  "dim": 128
+ },
+ "sdstyle_kd_0_13b_seed2": {
+  "config": {
+   "name": "sdstyle_small_s2",
+   "seed": 2,
+   "dim": 128,
+   "buckets": 524288,
+   "hidden": 256,
+   "init_std": 0.1,
+   "dropout": 0.1,
+   "token_dropout": 0.2,
+   "temperature": 1.0,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.01,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "sources": [
+    "emmediatopic",
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "base": "minishlab/potion-multilingual-128M"
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.8773085790869823,
+    "val_agreement": 0.7838908963748689,
+    "seconds": 66.86999379999907
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1415667374445152,
+    "val_agreement": 0.7848234059913742,
+    "seconds": 135.1472590000012
+   },
+   {
+    "epoch": 3,
+    "loss": 0.07733992245615588,
+    "val_agreement": 0.7841240237789953,
+    "seconds": 203.65707029999976
+   },
+   {
+    "epoch": 4,
+    "loss": 0.06312329469727422,
+    "val_agreement": 0.7886700081594591,
+    "seconds": 270.8837988000014
+   },
+   {
+    "epoch": 5,
+    "loss": 0.054925711415054805,
+    "val_agreement": 0.7911178459027859,
+    "seconds": 338.8250384999992
+   },
+   {
+    "epoch": 6,
+    "loss": 0.04894858407029426,
+    "val_agreement": 0.7897190814780277,
+    "seconds": 406.68892720000076
+   },
+   {
+    "epoch": 7,
+    "loss": 0.04404202976659882,
+    "val_agreement": 0.7915841007110386,
+    "seconds": 474.8658428000017
+   },
+   {
+    "epoch": 8,
+    "loss": 0.03991014909159941,
+    "val_agreement": 0.7967129036018183,
+    "seconds": 542.6467386000004
+   },
+   {
+    "epoch": 9,
+    "loss": 0.03713237744380849,
+    "val_agreement": 0.7891362629677119,
+    "seconds": 610.7526044000006
+   },
+   {
+    "epoch": 10,
+    "loss": 0.035003133233976996,
+    "val_agreement": 0.7942650658584917,
+    "seconds": 678.7378575000002
+   }
+  ],
+  "best_val_agreement": 0.7967129036018183,
+  "best_epoch": 8,
+  "train_docs": 277420,
+  "val_docs": 8579,
+  "device": "cuda",
+  "vocab_size": 500353,
+  "embedding_parameters": 131154048,
+  "head_parameters": 37393,
+  "peak_gpu_mb": 1766.9375,
+  "train_seconds": 678.7381391999988,
+  "format": "sdstyle_dan_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024,
+  "buckets": 524288,
+  "dim": 128
+ },
+ "control_ccnews_only_20k_seed0": {
+  "config": {
+   "name": "ccnews20k_s0",
+   "sources": [
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 0,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6108581941119908,
+    "val_agreement": 0.7033333333333334,
+    "seconds": 2.329124600015348
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8458554685705959,
+    "val_agreement": 0.755,
+    "seconds": 4.510802300006617
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5410049337365053,
+    "val_agreement": 0.7833333333333333,
+    "seconds": 6.679962299996987
+   },
+   {
+    "epoch": 4,
+    "loss": 0.35581751703822573,
+    "val_agreement": 0.795,
+    "seconds": 8.87052520000725
+   },
+   {
+    "epoch": 5,
+    "loss": 0.2364253716992073,
+    "val_agreement": 0.8016666666666666,
+    "seconds": 11.07832570001483
+   },
+   {
+    "epoch": 6,
+    "loss": 0.15797303727652767,
+    "val_agreement": 0.8083333333333333,
+    "seconds": 13.286122899997281
+   },
+   {
+    "epoch": 7,
+    "loss": 0.11045766228398081,
+    "val_agreement": 0.8066666666666666,
+    "seconds": 15.47507400001632
+   },
+   {
+    "epoch": 8,
+    "loss": 0.08177315614650352,
+    "val_agreement": 0.815,
+    "seconds": 17.49424810000346
+   },
+   {
+    "epoch": 9,
+    "loss": 0.06400938520189559,
+    "val_agreement": 0.8083333333333333,
+    "seconds": 19.722777999995742
+   },
+   {
+    "epoch": 10,
+    "loss": 0.05341828951347779,
+    "val_agreement": 0.8066666666666666,
+    "seconds": 21.82386309999856
+   }
+  ],
+  "best_val_agreement": 0.815,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 21.823943499999586,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "control_ccnews_only_20k_seed1": {
+  "config": {
+   "name": "ccnews20k_s1",
+   "sources": [
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 1,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6221677607829028,
+    "val_agreement": 0.67,
+    "seconds": 2.235575200000312
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8545124758981636,
+    "val_agreement": 0.7583333333333333,
+    "seconds": 4.635864599986235
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5420319054386403,
+    "val_agreement": 0.7666666666666667,
+    "seconds": 7.06957359999069
+   },
+   {
+    "epoch": 4,
+    "loss": 0.36043279679498264,
+    "val_agreement": 0.7766666666666666,
+    "seconds": 9.510933499987004
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23718603161892088,
+    "val_agreement": 0.785,
+    "seconds": 11.918327199993655
+   },
+   {
+    "epoch": 6,
+    "loss": 0.15870476290337718,
+    "val_agreement": 0.785,
+    "seconds": 14.344581499986816
+   },
+   {
+    "epoch": 7,
+    "loss": 0.1108292700728961,
+    "val_agreement": 0.7883333333333333,
+    "seconds": 16.546689499984495
+   },
+   {
+    "epoch": 8,
+    "loss": 0.08217020397975107,
+    "val_agreement": 0.7883333333333333,
+    "seconds": 18.97162529997877
+   },
+   {
+    "epoch": 9,
+    "loss": 0.06418288401988867,
+    "val_agreement": 0.7816666666666666,
+    "seconds": 21.215541099983966
+   },
+   {
+    "epoch": 10,
+    "loss": 0.05384985780460213,
+    "val_agreement": 0.785,
+    "seconds": 23.509513900004094
+   }
+  ],
+  "best_val_agreement": 0.7883333333333333,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 23.509607599989977,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "control_ccnews_only_20k_seed2": {
+  "config": {
+   "name": "ccnews20k_s2",
+   "sources": [
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 2,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6098188268076075,
+    "val_agreement": 0.7016666666666667,
+    "seconds": 2.3611206999921706
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8483207550379309,
+    "val_agreement": 0.7666666666666667,
+    "seconds": 4.943872600008035
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5423952327309662,
+    "val_agreement": 0.79,
+    "seconds": 7.458860000013374
+   },
+   {
+    "epoch": 4,
+    "loss": 0.3592625555425587,
+    "val_agreement": 0.7966666666666666,
+    "seconds": 10.034882000007201
+   },
+   {
+    "epoch": 5,
+    "loss": 0.2369417000820141,
+    "val_agreement": 0.8016666666666666,
+    "seconds": 12.585335700016003
+   },
+   {
+    "epoch": 6,
+    "loss": 0.16017337278662735,
+    "val_agreement": 0.805,
+    "seconds": 15.128426200011745
+   },
+   {
+    "epoch": 7,
+    "loss": 0.11114586818434617,
+    "val_agreement": 0.8033333333333333,
+    "seconds": 17.652688800008036
+   },
+   {
+    "epoch": 8,
+    "loss": 0.08088683703354876,
+    "val_agreement": 0.8116666666666666,
+    "seconds": 19.95687700001872
+   },
+   {
+    "epoch": 9,
+    "loss": 0.0645007204399644,
+    "val_agreement": 0.8083333333333333,
+    "seconds": 22.45120899999165
+   },
+   {
+    "epoch": 10,
+    "loss": 0.05415152540129207,
+    "val_agreement": 0.81,
+    "seconds": 24.754266000003554
+   }
+  ],
+  "best_val_agreement": 0.8116666666666666,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 24.75435249999282,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "control_ccnews_only_20k_seed3": {
+  "config": {
+   "name": "ccnews20k_s3",
+   "sources": [
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 3,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.620796290561311,
+    "val_agreement": 0.6933333333333334,
+    "seconds": 2.5992482000146993
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8526323126881036,
+    "val_agreement": 0.7516666666666667,
+    "seconds": 5.358150100015337
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5434943429707694,
+    "val_agreement": 0.79,
+    "seconds": 8.127406400017207
+   },
+   {
+    "epoch": 4,
+    "loss": 0.3601724131666001,
+    "val_agreement": 0.8,
+    "seconds": 10.918545699998504
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23944259407890117,
+    "val_agreement": 0.8016666666666666,
+    "seconds": 13.62045630000648
+   },
+   {
+    "epoch": 6,
+    "loss": 0.15946430901047026,
+    "val_agreement": 0.8016666666666666,
+    "seconds": 16.405887200002326
+   },
+   {
+    "epoch": 7,
+    "loss": 0.1109803117098588,
+    "val_agreement": 0.8016666666666666,
+    "seconds": 18.8710626999964
+   },
+   {
+    "epoch": 8,
+    "loss": 0.08129867198246934,
+    "val_agreement": 0.8,
+    "seconds": 21.451775399997132
+   },
+   {
+    "epoch": 9,
+    "loss": 0.06413005613306962,
+    "val_agreement": 0.7983333333333333,
+    "seconds": 23.939992500003427
+   },
+   {
+    "epoch": 10,
+    "loss": 0.05391498830894826,
+    "val_agreement": 0.795,
+    "seconds": 26.43952939999872
+   }
+  ],
+  "best_val_agreement": 0.8016666666666666,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 26.439598199998727,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ },
+ "control_ccnews_only_20k_seed4": {
+  "config": {
+   "name": "ccnews20k_s4",
+   "sources": [
+    "ccnews",
+    "ccnews_extra"
+   ],
+   "seed": 4,
+   "init": "potion",
+   "freeze_embeddings": false,
+   "hidden": 0,
+   "dropout": 0.1,
+   "loss": "kd",
+   "temperature": 1.0,
+   "token_dropout": 0.2,
+   "epochs": 10,
+   "batch_size": 64,
+   "lr_emb": 0.001,
+   "lr_head": 0.003,
+   "val_fraction": 0.03,
+   "max_docs": 0,
+   "bigram_bits": 0,
+   "lr_bigram": 0.01,
+   "idf_power": 0.0,
+   "conf_weight": 0.0,
+   "gpt_weight": 0.0,
+   "base": "minishlab/potion-multilingual-128M",
+   "extra": {}
+  },
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 1.6148949098272292,
+    "val_agreement": 0.6416666666666667,
+    "seconds": 2.420182300003944
+   },
+   {
+    "epoch": 2,
+    "loss": 0.8446810524849215,
+    "val_agreement": 0.71,
+    "seconds": 5.017660600016825
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5391662680473265,
+    "val_agreement": 0.735,
+    "seconds": 7.8816865000117105
+   },
+   {
+    "epoch": 4,
+    "loss": 0.3578312663551998,
+    "val_agreement": 0.755,
+    "seconds": 10.531163300009212
+   },
+   {
+    "epoch": 5,
+    "loss": 0.23578348111594863,
+    "val_agreement": 0.7566666666666667,
+    "seconds": 13.10809760002303
+   },
+   {
+    "epoch": 6,
+    "loss": 0.15815635276312875,
+    "val_agreement": 0.7633333333333333,
+    "seconds": 15.71751050002058
+   },
+   {
+    "epoch": 7,
+    "loss": 0.11024188565047267,
+    "val_agreement": 0.765,
+    "seconds": 18.32212470000377
+   },
+   {
+    "epoch": 8,
+    "loss": 0.08117940549803253,
+    "val_agreement": 0.7733333333333333,
+    "seconds": 21.069594600005075
+   },
+   {
+    "epoch": 9,
+    "loss": 0.06380258625981831,
+    "val_agreement": 0.7683333333333333,
+    "seconds": 23.804151100019226
+   },
+   {
+    "epoch": 10,
+    "loss": 0.054320813159738045,
+    "val_agreement": 0.7666666666666667,
+    "seconds": 26.380822100007208
+   }
+  ],
+  "best_val_agreement": 0.7733333333333333,
+  "train_docs": 19400,
+  "val_docs": 600,
+  "device": "cuda",
+  "train_seconds": 26.380893299996387,
+  "format": "token_table_fp16",
+  "labels": [
+   "arts, culture, entertainment and media",
+   "conflict, war and peace",
+   "crime, law and justice",
+   "disaster, accident and emergency incident",
+   "economy, business and finance",
+   "education",
+   "environment",
+   "health",
+   "human interest",
+   "labour",
+   "lifestyle and leisure",
+   "politics",
+   "religion",
+   "science and technology",
+   "society",
+   "sport",
+   "weather"
+  ],
+  "max_tokens": 1024
+ }
+}

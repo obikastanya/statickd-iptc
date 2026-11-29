@@ -1,0 +1,17 @@
+{
+ "date": "2026-10-17",
+ "reviewer": "two of the authors (joint session)",
+ "mapping_source": "src/statickd/testset/iptc_map.py",
+ "result": "all rules accepted, no changes",
+ "mapped_names": {
+  "total": 814,
+  "auto_accepted_identical_or_plural": 48,
+  "accepted_by_reviewer": 766,
+  "rejected": 0
+ },
+ "other_rules": {
+  "total": 102,
+  "accepted": 102,
+  "rejected": 0
+ }
+}

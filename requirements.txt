@@ -1,0 +1,5 @@
+# StaticKD inference with the package (examples/predict.py needs only numpy and tokenizers)
+numpy>=1.26
+pandas>=2.2
+tokenizers>=0.15
+safetensors>=0.4
