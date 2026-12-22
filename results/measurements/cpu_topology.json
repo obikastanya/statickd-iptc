@@ -1,0 +1,193 @@
+{
+ "machine": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+ "n_cores": 16,
+ "n_logical": 22,
+ "classes": [
+  0,
+  1
+ ],
+ "cores": [
+  {
+   "logical_cpus": [
+    0,
+    1
+   ],
+   "efficiency_class": 1,
+   "smt": true,
+   "core_index": 0
+  },
+  {
+   "logical_cpus": [
+    2
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 1
+  },
+  {
+   "logical_cpus": [
+    3
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 2
+  },
+  {
+   "logical_cpus": [
+    4
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 3
+  },
+  {
+   "logical_cpus": [
+    5
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 4
+  },
+  {
+   "logical_cpus": [
+    6
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 5
+  },
+  {
+   "logical_cpus": [
+    7
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 6
+  },
+  {
+   "logical_cpus": [
+    8
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 7
+  },
+  {
+   "logical_cpus": [
+    9
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 8
+  },
+  {
+   "logical_cpus": [
+    10,
+    11
+   ],
+   "efficiency_class": 1,
+   "smt": true,
+   "core_index": 9
+  },
+  {
+   "logical_cpus": [
+    12,
+    13
+   ],
+   "efficiency_class": 1,
+   "smt": true,
+   "core_index": 10
+  },
+  {
+   "logical_cpus": [
+    14,
+    15
+   ],
+   "efficiency_class": 1,
+   "smt": true,
+   "core_index": 11
+  },
+  {
+   "logical_cpus": [
+    16,
+    17
+   ],
+   "efficiency_class": 1,
+   "smt": true,
+   "core_index": 12
+  },
+  {
+   "logical_cpus": [
+    18,
+    19
+   ],
+   "efficiency_class": 1,
+   "smt": true,
+   "core_index": 13
+  },
+  {
+   "logical_cpus": [
+    20
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 14
+  },
+  {
+   "logical_cpus": [
+    21
+   ],
+   "efficiency_class": 0,
+   "smt": false,
+   "core_index": 15
+  }
+ ],
+ "pinning_check": {
+  "1 thread": {
+   "cpus": [
+    0
+   ],
+   "physical_cores": [
+    0
+   ],
+   "distinct_cores": true,
+   "all_highest_class": true
+  },
+  "4 threads": {
+   "cpus": [
+    0,
+    10,
+    12,
+    14
+   ],
+   "physical_cores": [
+    0,
+    9,
+    10,
+    11
+   ],
+   "distinct_cores": true,
+   "all_highest_class": true
+  },
+  "default list (6)": {
+   "cpus": [
+    0,
+    10,
+    12,
+    14,
+    16,
+    18
+   ],
+   "physical_cores": [
+    0,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "distinct_cores": true,
+   "all_highest_class": true
+  }
+ }
+}

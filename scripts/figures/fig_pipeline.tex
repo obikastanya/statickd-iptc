@@ -1,0 +1,59 @@
+% Pipeline figure of the paper. Compile: pdflatex fig_pipeline
+\documentclass[border=1pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,backgrounds}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\definecolor{ink}{HTML}{263238}
+\definecolor{kept}{HTML}{BFE3CF}
+\definecolor{upd}{HTML}{4FA97A}
+\definecolor{gone}{HTML}{F3A65A}
+\definecolor{blu}{HTML}{DCE6F7}
+\definecolor{own}{HTML}{0072B2}
+\definecolor{gry}{HTML}{ECEFF1}
+\begin{document}
+\begin{tikzpicture}[text=ink,
+  box/.style={draw=ink!70, rounded corners=3pt, align=center, font=\small, inner sep=3pt, minimum height=17mm},
+  arr/.style={-{Latex[length=2.4mm]}, line width=0.9pt, draw=ink},
+  lab/.style={font=\small, align=center},
+  pill/.style={rounded corners=2pt, font=\small, inner sep=2.5pt},
+  head/.style={font=\small\bfseries, align=center}]
+  \begin{scope}[on background layer]
+    \fill[blu!45, rounded corners=5pt]  (6.20,-2.95) rectangle (12.45,2.75);
+    \fill[kept!38, rounded corners=5pt] (12.65,-2.95) rectangle (17.55,2.75);
+  \end{scope}
+  \node[head] at (2.70,2.25)  {Teacher labeling};
+  \node[head] at (9.32,2.25)  {Stage 1: fold the classifier head};
+  \node[head] at (15.10,2.25) {Stage 2: fold the vocabulary};
+  \node[head] at (19.35,2.25) {Inference on CPU};
+  \node[box, fill=gry, minimum width=25mm] (d) at (1.25,0) {285,999\\news articles\\69 languages};
+  \node[box, fill=blu, minimum width=23mm] (t) at (4.35,0) {Teacher\\XLM-R-large\\transformer};
+  \node[box, fill=blu, minimum width=26mm] (s) at (7.75,0) {Student\\embeddings\\+ linear head};
+  % table T: 12 rows, 4 of them (orange) are removed in stage 2
+  \fill[kept] (10.35,-1.5) rectangle (11.65,1.5);
+  \foreach \r in {1,4,6,10} \fill[gone] (10.35,1.5-0.25*\r) rectangle (11.65,1.25-0.25*\r);
+  \foreach \r in {1,...,11} \draw[white, line width=0.6pt] (10.35,1.5-0.25*\r) -- (11.65,1.5-0.25*\r);
+  \foreach \c in {1,...,4} \draw[white, line width=0.6pt] (10.35+0.26*\c,-1.5) -- (10.35+0.26*\c,1.5);
+  \draw[ink!70] (10.35,-1.5) rectangle (11.65,1.5);
+  \node[lab] at (11.0,-2.25) {500,353 pieces\\$\times$ 17 topics};
+  % folded table: 8 rows, 3 of them (dark green) received residuals
+  \fill[kept] (15.30,-1.0) rectangle (16.60,1.0);
+  \foreach \r in {0,3,6} \fill[upd] (15.30,1.0-0.25*\r) rectangle (16.60,0.75-0.25*\r);
+  \foreach \r in {1,...,7} \draw[white, line width=0.6pt] (15.30,1.0-0.25*\r) -- (16.60,1.0-0.25*\r);
+  \foreach \c in {1,...,4} \draw[white, line width=0.6pt] (15.30+0.26*\c,-1.0) -- (15.30+0.26*\c,1.0);
+  \draw[own, line width=0.7pt] (15.30,-1.0) rectangle (16.60,1.0);
+  \node[font=\normalsize\bfseries, text=own] at (15.95,1.38) {StaticKD};
+  \node[lab] at (15.95,-2.25) {335,441 pieces\\$\times$ 17 topics};
+  \node[box, fill=gry, minimum width=26mm] (inf) at (19.35,0) {Look up rows,\\average them,\\return the topic};
+  \draw[arr] (d) -- (t);
+  \draw[arr] (t) -- node[lab, above]{logits} (s);
+  \draw[arr] (s) -- node[lab, above]{fold\\head} (10.35,0);
+  \draw[arr] (11.65,0) -- (15.30,0);
+  \node[pill, fill=gone] at (13.88,0.42)  {remove pieces};
+  \node[pill, fill=upd, text=white]  at (13.88,-0.42) {add residuals};
+  \draw[arr] (16.60,0) -- (inf);
+\end{tikzpicture}
+\end{document}

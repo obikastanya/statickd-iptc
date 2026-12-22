@@ -1,0 +1,86 @@
+% Two-stage folding figure of the paper. Compile: pdflatex fig_folding
+\documentclass[border=1pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,backgrounds}
+\definecolor{ink}{HTML}{263238}
+\definecolor{kept}{HTML}{BFE3CF}
+\definecolor{upd}{HTML}{4FA97A}
+\definecolor{gone}{HTML}{F3A65A}
+\definecolor{blu}{HTML}{DCE6F7}
+\definecolor{blud}{HTML}{B9CCEE}
+\definecolor{gry}{HTML}{ECEFF1}
+% \tab{x}{y}{width}{height}{columns}{rows}{fill}: table with its lower left corner at (x,y)
+\newcommand{\tab}[7]{%
+  \fill[#7] (#1,#2) rectangle ++(#3,#4);
+  \foreach \i in {1,...,#5} \draw[white, line width=0.6pt] ({#1+#3*\i/#5},#2) -- ++(0,#4);
+  \foreach \i in {1,...,#6} \draw[white, line width=0.6pt] (#1,{#2+#4*\i/#6}) -- ++(#3,0);
+  \draw[ink!70] (#1,#2) rectangle ++(#3,#4);}
+\begin{document}
+\begin{tikzpicture}[text=ink,
+  arr/.style={-{Latex[length=2.4mm]}, line width=0.9pt, draw=ink},
+  lab/.style={font=\small, align=center},
+  pill/.style={rounded corners=2pt, font=\small, inner sep=3pt, minimum height=5.6mm},
+  box/.style={draw=ink!70, rounded corners=3pt, align=center, font=\small, inner sep=4pt, minimum height=11mm},
+  head/.style={font=\small\bfseries, anchor=west}]
+  \begin{scope}[on background layer]
+    \fill[blu!45, rounded corners=5pt]  (0,-0.35) rectangle (7.55,5.0);
+    \fill[kept!38, rounded corners=5pt] (7.75,-0.35) rectangle (20.6,5.0);
+    \fill[gry!55, rounded corners=5pt]  (0,-3.35) rectangle (20.6,-0.55);
+  \end{scope}
+  % (a) stage 1
+  \node[head] at (0.15,4.62) {(a) Stage 1: fold the classifier head};
+  \tab{0.75}{0.75}{2.3}{2.6}{12}{10}{blud}
+  \node[lab] at (1.9,3.68) {embeddings $E$};
+  \node[lab] at (1.9,0.40) {256 columns};
+  \node[lab, rotate=90] at (0.42,2.05) {500,353 pieces};
+  \node[lab] at (3.42,2.05) {$\times$};
+  \tab{3.80}{1.05}{0.85}{2.0}{4}{8}{blud}
+  \node[lab] at (4.22,3.68) {head $W^{\top}$};
+  \node[lab] at (5.03,2.05) {$=$};
+  \tab{5.75}{0.75}{0.85}{2.6}{4}{10}{kept}
+  \node[lab] at (6.17,3.68) {table $T$};
+  \node[lab] at (6.17,0.40) {17 topics};
+  % (b) stage 2
+  \node[head] at (7.90,4.62) {(b) Stage 2: fold the vocabulary};
+  \node[lab, text=ink!75] at (8.95,3.85)  {token piece};
+  \node[lab, text=ink!75] at (11.75,3.85) {shorter pieces};
+  \node[lab, text=ink!75] at (14.95,3.85) {backoff error $\varepsilon$};
+  \node[lab, text=ink!75] at (18.65,3.85) {decision};
+  \draw[ink!30] (8.0,3.52) -- (20.35,3.52);
+  \node[pill, fill=gone] (r) at (8.95,2.75) {received};
+  \node[pill, fill=kept] (r1) at (11.35,2.75) {receive};
+  \node[pill, fill=kept] at (12.45,2.75) {d};
+  \draw[arr] (r) -- (r1);
+  \fill[gone] (13.55,2.55) rectangle ++(0.376,0.4);
+  \node[lab, anchor=west] at (13.97,2.75) {small};
+  \node[lab] at (18.65,2.75) {\textbf{remove}, add the\\residual to \emph{receive} and \emph{d}};
+  \draw[ink!15] (8.0,2.05) -- (20.35,2.05);
+  \node[pill, fill=upd, text=white] (w) at (8.95,1.35) {weather};
+  \node[pill, fill=kept] (w1) at (11.05,1.35) {we};
+  \node[pill, fill=kept] at (11.75,1.35) {a};
+  \node[pill, fill=kept] at (12.55,1.35) {ther};
+  \draw[arr] (w) -- (w1);
+  \fill[upd] (13.55,1.15) rectangle ++(2.10,0.4);
+  \node[lab, anchor=west] at (15.70,1.35) {large};
+  \node[lab] at (18.65,1.35) {\textbf{keep}, shorter pieces\\have other meanings};
+  \node[lab, text=ink!75] at (14.2,0.18) {$\varepsilon$ = distance between the row of the piece and the average row of its shorter pieces};
+  % (c) inference
+  \node[head] at (0.15,-0.93) {(c) Inference: look up and average};
+  \node[box, fill=white] (a) at (1.75,-2.25) {article};
+  \node[box, fill=white] (p) at (5.35,-2.25) {token pieces\\$t_1,\dots,t_n$};
+  \tab{8.30}{-2.13}{1.7}{0.22}{8}{1}{kept}
+  \tab{8.30}{-2.45}{1.7}{0.22}{8}{1}{kept}
+  \tab{8.30}{-1.81}{1.7}{0.22}{8}{1}{kept}
+  \node[lab] at (9.15,-2.88) {rows of $\tilde{T}$};
+  \tab{12.75}{-2.36}{1.7}{0.22}{8}{1}{upd}
+  \node[lab] at (13.6,-2.88) {17 topic scores};
+  \node[box, fill=white] (y) at (18.3,-2.25) {topic with the\\highest score};
+  \draw[arr] (a) -- node[lab, above]{tokenizer} (p);
+  \draw[arr] (p) -- node[lab, above]{look up} (8.30,-2.25);
+  \draw[arr] (10.0,-2.25) -- node[lab, above]{average + $\mathbf{b}$} (12.75,-2.25);
+  \draw[arr] (14.45,-2.25) -- (y);
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this code, the model, or the test set, please cite the paper."
+title: "StaticKD: Distilling a Multilingual IPTC News Topic Classifier into a Two-Stage Folded Token-Logit Table for CPU Inference"
+authors:
+  - family-names: Kastanya
+    given-names: Obi
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Alwy
+    given-names: Ananta Dwi Prayoga
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Sunaryono
+    given-names: Dwi
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Amaliah
+    given-names: Bilqis
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Firgiawan
+    given-names: Wawan
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+  - family-names: Roshif
+    given-names: Alief Flostyo Zulfiqor
+    affiliation: "Institut Teknologi Sepuluh Nopember"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/obikastanya/statickd-iptc"
+keywords:
+  - knowledge distillation
+  - static embeddings
+  - vocabulary reduction
+  - multilingual text classification
+  - news topic classification
+  - IPTC Media Topics
+  - efficient inference
+preferred-citation:
+  type: article
+  title: "StaticKD: Distilling a Multilingual IPTC News Topic Classifier into a Two-Stage Folded Token-Logit Table for CPU Inference"
+  authors:
+    - family-names: Kastanya
+      given-names: Obi
+    - family-names: Alwy
+      given-names: Ananta Dwi Prayoga
+    - family-names: Sunaryono
+      given-names: Dwi
+    - family-names: Amaliah
+      given-names: Bilqis
+    - family-names: Firgiawan
+      given-names: Wawan
+    - family-names: Roshif
+      given-names: Alief Flostyo Zulfiqor
+  # journal, year, volume, and doi: added on publication

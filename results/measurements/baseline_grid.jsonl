@@ -1,0 +1,41 @@
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.1, "dim": 100, "epoch": 5, "dev_macro_f1": 0.35788, "dev_accuracy": 0.589, "train_seconds": 446.3}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.1, "dim": 100, "epoch": 15, "dev_macro_f1": 0.63942, "dev_accuracy": 0.732, "train_seconds": 1312.0}
+{"baseline": "tfidf_svm_kd", "c": 0.1, "dev_macro_f1": 0.7099, "dev_accuracy": 0.778, "train_seconds": 211.8}
+{"baseline": "tfidf_svm_kd", "c": 0.25, "dev_macro_f1": 0.74523, "dev_accuracy": 0.791, "train_seconds": 250.5}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.1, "dim": 100, "epoch": 5, "dev_macro_f1": 0.4494, "dev_accuracy": 0.645, "train_seconds": 222.8}
+{"baseline": "tfidf_svm_kd", "c": 0.5, "dev_macro_f1": 0.75539, "dev_accuracy": 0.798, "train_seconds": 405.3}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.1, "dim": 100, "epoch": 25, "dev_macro_f1": 0.71929, "dev_accuracy": 0.773, "train_seconds": 3079.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.1, "dim": 100, "epoch": 15, "dev_macro_f1": 0.69355, "dev_accuracy": 0.752, "train_seconds": 631.6}
+{"baseline": "tfidf_svm_kd", "c": 1.0, "dev_macro_f1": 0.75236, "dev_accuracy": 0.796, "train_seconds": 466.0}
+{"baseline": "tfidf_svm_kd", "c": 2.0, "dev_macro_f1": 0.74642, "dev_accuracy": 0.788, "train_seconds": 723.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.1, "dim": 100, "epoch": 25, "dev_macro_f1": 0.72826, "dev_accuracy": 0.764, "train_seconds": 1031.0}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.1, "dim": 300, "epoch": 5, "dev_macro_f1": 0.35667, "dev_accuracy": 0.586, "train_seconds": 1733.9}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.1, "dim": 300, "epoch": 5, "dev_macro_f1": 0.45163, "dev_accuracy": 0.642, "train_seconds": 449.5}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.1, "dim": 300, "epoch": 15, "dev_macro_f1": 0.69382, "dev_accuracy": 0.75, "train_seconds": 1216.1}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.1, "dim": 300, "epoch": 25, "dev_macro_f1": 0.72943, "dev_accuracy": 0.766, "train_seconds": 1914.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.5, "dim": 100, "epoch": 5, "dev_macro_f1": 0.71725, "dev_accuracy": 0.767, "train_seconds": 215.4}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.5, "dim": 100, "epoch": 15, "dev_macro_f1": 0.73654, "dev_accuracy": 0.776, "train_seconds": 565.6}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.1, "dim": 300, "epoch": 15, "dev_macro_f1": 0.6334, "dev_accuracy": 0.727, "train_seconds": 4638.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.5, "dim": 100, "epoch": 25, "dev_macro_f1": 0.73361, "dev_accuracy": 0.774, "train_seconds": 902.5}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.5, "dim": 300, "epoch": 5, "dev_macro_f1": 0.72025, "dev_accuracy": 0.769, "train_seconds": 404.7}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.5, "dim": 300, "epoch": 15, "dev_macro_f1": 0.73522, "dev_accuracy": 0.775, "train_seconds": 1209.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 0.5, "dim": 300, "epoch": 25, "dev_macro_f1": 0.7283, "dev_accuracy": 0.77, "train_seconds": 1942.5}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 1.0, "dim": 100, "epoch": 5, "dev_macro_f1": 0.73223, "dev_accuracy": 0.773, "train_seconds": 217.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 1.0, "dim": 100, "epoch": 15, "dev_macro_f1": 0.74342, "dev_accuracy": 0.777, "train_seconds": 582.5}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 1.0, "dim": 100, "epoch": 25, "dev_macro_f1": 0.73591, "dev_accuracy": 0.777, "train_seconds": 949.0}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 1.0, "dim": 300, "epoch": 5, "dev_macro_f1": 0.73083, "dev_accuracy": 0.776, "train_seconds": 415.4}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 1.0, "dim": 300, "epoch": 15, "dev_macro_f1": 0.73352, "dev_accuracy": 0.775, "train_seconds": 1169.3}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.1, "dim": 300, "epoch": 25, "dev_macro_f1": 0.70824, "dev_accuracy": 0.769, "train_seconds": 7729.7}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.5, "dim": 100, "epoch": 5, "dev_macro_f1": 0.70783, "dev_accuracy": 0.766, "train_seconds": 711.8}
+{"baseline": "ft_kd_subword", "tokens": "subword", "lr": 1.0, "dim": 300, "epoch": 25, "dev_macro_f1": 0.73231, "dev_accuracy": 0.773, "train_seconds": 1894.7}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.5, "dim": 100, "epoch": 15, "dev_macro_f1": 0.7446, "dev_accuracy": 0.789, "train_seconds": 1836.3}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.5, "dim": 100, "epoch": 25, "dev_macro_f1": 0.73811, "dev_accuracy": 0.78, "train_seconds": 2907.4}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.5, "dim": 300, "epoch": 5, "dev_macro_f1": 0.70308, "dev_accuracy": 0.761, "train_seconds": 1203.9}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.5, "dim": 300, "epoch": 15, "dev_macro_f1": 0.73339, "dev_accuracy": 0.782, "train_seconds": 2692.9}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 0.5, "dim": 300, "epoch": 25, "dev_macro_f1": 0.73464, "dev_accuracy": 0.782, "train_seconds": 4254.3}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 1.0, "dim": 100, "epoch": 5, "dev_macro_f1": 0.72759, "dev_accuracy": 0.779, "train_seconds": 393.2}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 1.0, "dim": 100, "epoch": 15, "dev_macro_f1": 0.74539, "dev_accuracy": 0.79, "train_seconds": 1134.4}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 1.0, "dim": 100, "epoch": 25, "dev_macro_f1": 0.73402, "dev_accuracy": 0.78, "train_seconds": 1938.2}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 1.0, "dim": 300, "epoch": 5, "dev_macro_f1": 0.73442, "dev_accuracy": 0.785, "train_seconds": 879.1}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 1.0, "dim": 300, "epoch": 15, "dev_macro_f1": 0.74689, "dev_accuracy": 0.792, "train_seconds": 2552.7}
+{"baseline": "ft_kd_word", "tokens": "word", "lr": 1.0, "dim": 300, "epoch": 25, "dev_macro_f1": 0.73801, "dev_accuracy": 0.779, "train_seconds": 4290.1}
